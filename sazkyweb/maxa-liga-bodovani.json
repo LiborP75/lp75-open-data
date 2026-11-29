@@ -3,17 +3,17 @@
  "source_url": "https://sazkyweb.cz/maxa-liga-2026-27.html#bodovani",
  "title": "Maxa liga 2026/27 — kanadské bodování",
  "license": "CC BY 4.0 — uveďte zdroj SazkyWeb.cz s odkazem",
- "updated": "2026-11-26T23:07:00+01:00",
+ "updated": "2026-11-28T23:08:00+01:00",
  "zdroj": "oficiální statistiky ČSLH (czehockey.cz)",
  "bodovani": [
   {
    "poradi": 1,
    "hrac": "Pavel Klhůfek",
    "klub": "Vsetín",
-   "zapasy": 23,
+   "zapasy": 24,
    "goly": 7,
-   "asistence": 27,
-   "body": 34
+   "asistence": 28,
+   "body": 35
   },
   {
    "poradi": 2,
@@ -37,7 +37,7 @@
    "poradi": 4,
    "hrac": "Vojtěch Střondala",
    "klub": "Frýdek-Místek",
-   "zapasy": 26,
+   "zapasy": 27,
    "goly": 10,
    "asistence": 15,
    "body": 25
@@ -46,13 +46,22 @@
    "poradi": 5,
    "hrac": "Petr Mrázek",
    "klub": "Přerov",
-   "zapasy": 26,
+   "zapasy": 27,
    "goly": 7,
    "asistence": 18,
    "body": 25
   },
   {
    "poradi": 6,
+   "hrac": "Filip Suchý",
+   "klub": "Vsetín",
+   "zapasy": 26,
+   "goly": 12,
+   "asistence": 12,
+   "body": 24
+  },
+  {
+   "poradi": 7,
    "hrac": "Pavel Novák",
    "klub": "Tábor",
    "zapasy": 23,
@@ -61,7 +70,7 @@
    "body": 24
   },
   {
-   "poradi": 7,
+   "poradi": 8,
    "hrac": "Cole Coskey",
    "klub": "Chomutov",
    "zapasy": 24,
@@ -70,120 +79,111 @@
    "body": 24
   },
   {
-   "poradi": 8,
+   "poradi": 9,
    "hrac": "Ondřej Slováček",
    "klub": "Vsetín",
-   "zapasy": 25,
-   "goly": 0,
+   "zapasy": 26,
+   "goly": 1,
    "asistence": 23,
+   "body": 24
+  },
+  {
+   "poradi": 10,
+   "hrac": "Martin Dočekal",
+   "klub": "Třebíč",
+   "zapasy": 27,
+   "goly": 14,
+   "asistence": 9,
    "body": 23
   },
   {
-   "poradi": 9,
-   "hrac": "František Formánek",
-   "klub": "Pardubice B",
-   "zapasy": 26,
+   "poradi": 11,
+   "hrac": "Richard Cachnín",
+   "klub": "Jihlava",
+   "zapasy": 25,
    "goly": 11,
    "asistence": 11,
    "body": 22
   },
   {
-   "poradi": 10,
+   "poradi": 12,
+   "hrac": "František Formánek",
+   "klub": "Pardubice B",
+   "zapasy": 27,
+   "goly": 11,
+   "asistence": 11,
+   "body": 22
+  },
+  {
+   "poradi": 13,
+   "hrac": "Tomáš Čachotský",
+   "klub": "Jihlava",
+   "zapasy": 26,
+   "goly": 8,
+   "asistence": 14,
+   "body": 22
+  },
+  {
+   "poradi": 14,
    "hrac": "Šimon Jenáček",
    "klub": "Vsetín",
-   "zapasy": 25,
+   "zapasy": 26,
    "goly": 4,
    "asistence": 18,
    "body": 22
   },
   {
-   "poradi": 11,
-   "hrac": "Martin Dočekal",
+   "poradi": 15,
+   "hrac": "Matěj Psota",
    "klub": "Třebíč",
-   "zapasy": 26,
-   "goly": 13,
-   "asistence": 8,
-   "body": 21
-  },
-  {
-   "poradi": 12,
-   "hrac": "Richard Cachnín",
-   "klub": "Jihlava",
-   "zapasy": 24,
-   "goly": 11,
-   "asistence": 10,
-   "body": 21
-  },
-  {
-   "poradi": 13,
-   "hrac": "Filip Suchý",
-   "klub": "Vsetín",
-   "zapasy": 25,
-   "goly": 11,
-   "asistence": 10,
-   "body": 21
-  },
-  {
-   "poradi": 14,
-   "hrac": "Jake Gricius",
-   "klub": "Slavia Praha",
-   "zapasy": 26,
+   "zapasy": 27,
    "goly": 9,
    "asistence": 12,
    "body": 21
   },
   {
-   "poradi": 15,
-   "hrac": "Tomáš Čachotský",
-   "klub": "Jihlava",
-   "zapasy": 25,
-   "goly": 8,
-   "asistence": 13,
+   "poradi": 16,
+   "hrac": "Jake Gricius",
+   "klub": "Slavia Praha",
+   "zapasy": 27,
+   "goly": 9,
+   "asistence": 12,
    "body": 21
   },
   {
-   "poradi": 16,
+   "poradi": 17,
+   "hrac": "Martin Hanzl",
+   "klub": "Chomutov",
+   "zapasy": 25,
+   "goly": 5,
+   "asistence": 16,
+   "body": 21
+  },
+  {
+   "poradi": 18,
+   "hrac": "Lukáš Pech",
+   "klub": "Tábor",
+   "zapasy": 22,
+   "goly": 3,
+   "asistence": 18,
+   "body": 21
+  },
+  {
+   "poradi": 19,
    "hrac": "Martin Novák",
    "klub": "Přerov",
-   "zapasy": 26,
+   "zapasy": 27,
    "goly": 11,
    "asistence": 9,
    "body": 20
   },
   {
-   "poradi": 17,
-   "hrac": "Matěj Psota",
-   "klub": "Třebíč",
-   "zapasy": 26,
-   "goly": 8,
-   "asistence": 12,
-   "body": 20
-  },
-  {
-   "poradi": 18,
-   "hrac": "Jakub Doktor",
-   "klub": "Zlín",
-   "zapasy": 26,
-   "goly": 8,
-   "asistence": 12,
-   "body": 20
-  },
-  {
-   "poradi": 19,
-   "hrac": "Martin Hanzl",
-   "klub": "Chomutov",
-   "zapasy": 24,
-   "goly": 5,
-   "asistence": 15,
-   "body": 20
-  },
-  {
    "poradi": 20,
-   "hrac": "Lukáš Pech",
-   "klub": "Tábor",
-   "zapasy": 21,
-   "goly": 3,
-   "asistence": 17,
+   "hrac": "Matouš Menšík",
+   "klub": "Jihlava",
+   "zapasy": 26,
+   "goly": 10,
+   "asistence": 10,
    "body": 20
   }
  ]
