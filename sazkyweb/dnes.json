@@ -1,346 +1,58 @@
 {
  "source": "SazkyWeb.cz",
  "source_url": "https://sazkyweb.cz/tipsport-kurzy-dnes.html",
- "title": "Dnes hrají — program 2026-11-29",
+ "title": "Dnes hrají — program 2026-11-30",
  "license": "CC BY 4.0 — uveďte zdroj SazkyWeb.cz s odkazem",
- "updated": "2026-11-29T06:47:00+01:00",
- "datum": "2026-11-29",
+ "updated": "2026-11-30T06:46:00+01:00",
+ "datum": "2026-11-30",
  "zapasy": [
   {
-   "cas": "10:15",
-   "soutez": "Chance Národní Liga",
-   "domaci": "Slavia Praha B",
-   "hoste": "Česká Lípa",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/chance-narodni-liga.html"
-  },
-  {
-   "cas": "12:30",
-   "soutez": "Serie A",
-   "domaci": "Udinese",
-   "hoste": "Fiorentina",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/serie-a.html"
-  },
-  {
-   "cas": "13:00",
-   "soutez": "Chance Liga",
-   "domaci": "Slavia Praha",
-   "hoste": "Baník Ostrava",
-   "tv_tipsport": false,
-   "stranka": "https://sazkyweb.cz/chance-liga/prehled.html"
-  },
-  {
-   "cas": "13:00",
-   "soutez": "Premier League",
-   "domaci": "Everton",
-   "hoste": "Liverpool",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/premier-league.html"
-  },
-  {
-   "cas": "14:00",
-   "soutez": "La Liga",
-   "domaci": "Valencia",
-   "hoste": "Osasuna",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/la-liga.html"
-  },
-  {
-   "cas": "14:00",
-   "soutez": "Tipsport extraliga",
-   "domaci": "Mladá Boleslav",
-   "hoste": "Třinec",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/extraliga-2026-27.html"
-  },
-  {
-   "cas": "14:30",
-   "soutez": "Chance Národní Liga",
-   "domaci": "Baník Ostrava B",
-   "hoste": "Kladno",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/chance-narodni-liga.html"
-  },
-  {
-   "cas": "14:45",
-   "soutez": "Ekstraklasa",
-   "domaci": "Lech Poznaň",
-   "hoste": "Szczecin",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/ekstraklasa.html"
-  },
-  {
-   "cas": "15:00",
-   "soutez": "Chance Liga",
-   "domaci": "Zbrojovka Brno",
-   "hoste": "Viktoria Plzeň",
-   "tv_tipsport": false,
-   "stranka": "https://sazkyweb.cz/chance-liga/prehled.html"
-  },
-  {
-   "cas": "15:00",
-   "soutez": "Chance Liga",
-   "domaci": "Jablonec",
-   "hoste": "Pardubice",
-   "tv_tipsport": false,
-   "stranka": "https://sazkyweb.cz/chance-liga/prehled.html"
-  },
-  {
-   "cas": "15:00",
-   "soutez": "Davis Cup - finále",
-   "domaci": "Itálie",
-   "hoste": "Španělsko",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/davis-cup-2026-cesko-usa.html"
-  },
-  {
-   "cas": "15:00",
-   "soutez": "Ligue 1",
-   "domaci": "Auxerre",
-   "hoste": "Marseille",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/ligue-1.html"
-  },
-  {
-   "cas": "15:00",
-   "soutez": "Serie A",
-   "domaci": "Sassuolo",
-   "hoste": "Napoli",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/serie-a.html"
-  },
-  {
-   "cas": "15:00",
-   "soutez": "Tipsport extraliga",
-   "domaci": "Liberec",
-   "hoste": "Pardubice",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/extraliga-2026-27.html"
-  },
-  {
-   "cas": "15:05",
-   "soutez": "Premier League",
-   "domaci": "Brighton",
-   "hoste": "Newcastle",
-   "tv_tipsport": false,
-   "stranka": "https://sazkyweb.cz/premier-league.html"
-  },
-  {
-   "cas": "15:05",
-   "soutez": "Premier League",
-   "domaci": "Crystal Palace",
-   "hoste": "Hull",
-   "tv_tipsport": false,
-   "stranka": "https://sazkyweb.cz/premier-league.html"
-  },
-  {
-   "cas": "15:05",
-   "soutez": "Premier League",
-   "domaci": "Fulham",
-   "hoste": "Bournemouth",
-   "tv_tipsport": false,
-   "stranka": "https://sazkyweb.cz/premier-league.html"
-  },
-  {
-   "cas": "15:05",
-   "soutez": "Premier League",
-   "domaci": "Sunderland",
-   "hoste": "Tottenham",
-   "tv_tipsport": false,
-   "stranka": "https://sazkyweb.cz/premier-league.html"
-  },
-  {
-   "cas": "15:30",
-   "soutez": "Bundesliga",
-   "domaci": "Freiburg",
-   "hoste": "RB Leipzig",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/bundesliga.html"
-  },
-  {
-   "cas": "16:00",
-   "soutez": "Tipsport extraliga",
-   "domaci": "Karlovy Vary",
-   "hoste": "Olomouc",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/extraliga-2026-27.html"
-  },
-  {
-   "cas": "16:00",
-   "soutez": "Tipsport extraliga",
-   "domaci": "Hradec Králové",
-   "hoste": "Litvínov",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/extraliga-2026-27.html"
-  },
-  {
-   "cas": "16:00",
-   "soutez": "Tipsport extraliga",
-   "domaci": "Sparta Praha",
-   "hoste": "Plzeň",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/extraliga-2026-27.html"
-  },
-  {
-   "cas": "16:00",
-   "soutez": "Tipsport extraliga",
-   "domaci": "České Budějovice",
-   "hoste": "Vítkovice",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/extraliga-2026-27.html"
-  },
-  {
-   "cas": "16:15",
-   "soutez": "La Liga",
-   "domaci": "Deportivo A Coruna",
-   "hoste": "FC Barcelona",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/la-liga.html"
-  },
-  {
-   "cas": "17:15",
-   "soutez": "Ligue 1",
-   "domaci": "Toulouse",
-   "hoste": "Rennes",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/ligue-1.html"
-  },
-  {
-   "cas": "17:30",
-   "soutez": "Bundesliga",
-   "domaci": "Hoffenheim",
-   "hoste": "Augsburg",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/bundesliga.html"
-  },
-  {
-   "cas": "17:30",
-   "soutez": "Ekstraklasa",
-   "domaci": "Legia Warszawa",
-   "hoste": "Wieczysta Kraków",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/ekstraklasa.html"
-  },
-  {
-   "cas": "17:30",
+   "cas": "17:00",
    "soutez": "Maxa liga",
-   "domaci": "Jihlava",
-   "hoste": "Vsetín",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/maxa-liga-2026-27.html"
-  },
-  {
-   "cas": "17:30",
-   "soutez": "Maxa liga",
-   "domaci": "Havířov",
+   "domaci": "Frýdek Místek",
    "hoste": "Kolín",
    "tv_tipsport": true,
    "stranka": "https://sazkyweb.cz/maxa-liga-2026-27.html"
   },
   {
-   "cas": "17:30",
-   "soutez": "Premier League",
-   "domaci": "Arsenal",
-   "hoste": "Manchester City",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/premier-league.html"
-  },
-  {
-   "cas": "18:00",
-   "soutez": "Chance Liga",
-   "domaci": "Zlín",
-   "hoste": "Sparta Praha",
-   "tv_tipsport": false,
-   "stranka": "https://sazkyweb.cz/chance-liga/prehled.html"
-  },
-  {
-   "cas": "18:00",
+   "cas": "18:30",
    "soutez": "Serie A",
-   "domaci": "AS Roma",
-   "hoste": "Monza",
+   "domaci": "Lecce",
+   "hoste": "Atalanta Bergamo",
    "tv_tipsport": true,
    "stranka": "https://sazkyweb.cz/serie-a.html"
   },
   {
-   "cas": "18:00",
-   "soutez": "Tipsport extraliga",
-   "domaci": "Kometa Brno",
-   "hoste": "Kladno",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/extraliga-2026-27.html"
-  },
-  {
-   "cas": "18:30",
-   "soutez": "La Liga",
-   "domaci": "Celta Vigo",
-   "hoste": "Villarreal",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/la-liga.html"
-  },
-  {
-   "cas": "19:30",
-   "soutez": "Bundesliga",
-   "domaci": "Dortmund",
-   "hoste": "Leverkusen",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/bundesliga.html"
-  },
-  {
-   "cas": "20:00",
-   "soutez": "sipky-ms",
-   "domaci": "Crabtree Cameron",
-   "hoste": "Schmidt Jan",
-   "tv_tipsport": false,
-   "stranka": null
-  },
-  {
-   "cas": "20:07",
-   "soutez": "NHL",
-   "domaci": "Chicago Blackhawks",
-   "hoste": "Minnesota Wild",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/nhl-2026-27.html"
-  },
-  {
-   "cas": "20:15",
+   "cas": "19:00",
    "soutez": "Ekstraklasa",
-   "domaci": "Bialystok",
-   "hoste": "Radomiak Radom",
+   "domaci": "Kielce",
+   "hoste": "Cracovia Kraków",
    "tv_tipsport": true,
    "stranka": "https://sazkyweb.cz/ekstraklasa.html"
   },
   {
-   "cas": "20:45",
-   "soutez": "Ligue 1",
-   "domaci": "Lyon",
-   "hoste": "Monaco",
+   "cas": "19:07",
+   "soutez": "NHL",
+   "domaci": "Nashville Predators",
+   "hoste": "Ottawa Senators",
    "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/ligue-1.html"
+   "stranka": "https://sazkyweb.cz/nhl-2026-27.html"
   },
   {
    "cas": "20:45",
    "soutez": "Serie A",
-   "domaci": "Como",
-   "hoste": "Juventus Torino",
+   "domaci": "Cagliari",
+   "hoste": "AC Milan",
    "tv_tipsport": true,
    "stranka": "https://sazkyweb.cz/serie-a.html"
   },
   {
    "cas": "21:00",
    "soutez": "La Liga",
-   "domaci": "Real Sociedad",
-   "hoste": "FC Sevilla",
+   "domaci": "Espanyol",
+   "hoste": "Getafe",
    "tv_tipsport": true,
    "stranka": "https://sazkyweb.cz/la-liga.html"
-  },
-  {
-   "cas": "23:07",
-   "soutez": "NHL",
-   "domaci": "Boston Bruins",
-   "hoste": "Vancouver Canucks",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/nhl-2026-27.html"
   }
  ]
 }

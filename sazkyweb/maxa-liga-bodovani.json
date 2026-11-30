@@ -3,14 +3,14 @@
  "source_url": "https://sazkyweb.cz/maxa-liga-2026-27.html#bodovani",
  "title": "Maxa liga 2026/27 — kanadské bodování",
  "license": "CC BY 4.0 — uveďte zdroj SazkyWeb.cz s odkazem",
- "updated": "2026-11-28T23:08:00+01:00",
+ "updated": "2026-11-29T23:08:00+01:00",
  "zdroj": "oficiální statistiky ČSLH (czehockey.cz)",
  "bodovani": [
   {
    "poradi": 1,
    "hrac": "Pavel Klhůfek",
    "klub": "Vsetín",
-   "zapasy": 24,
+   "zapasy": 25,
    "goly": 7,
    "asistence": 28,
    "body": 35
@@ -55,7 +55,7 @@
    "poradi": 6,
    "hrac": "Filip Suchý",
    "klub": "Vsetín",
-   "zapasy": 26,
+   "zapasy": 27,
    "goly": 12,
    "asistence": 12,
    "body": 24
@@ -82,7 +82,7 @@
    "poradi": 9,
    "hrac": "Ondřej Slováček",
    "klub": "Vsetín",
-   "zapasy": 26,
+   "zapasy": 27,
    "goly": 1,
    "asistence": 23,
    "body": 24
@@ -100,10 +100,10 @@
    "poradi": 11,
    "hrac": "Richard Cachnín",
    "klub": "Jihlava",
-   "zapasy": 25,
+   "zapasy": 26,
    "goly": 11,
-   "asistence": 11,
-   "body": 22
+   "asistence": 12,
+   "body": 23
   },
   {
    "poradi": 12,
@@ -118,7 +118,7 @@
    "poradi": 13,
    "hrac": "Tomáš Čachotský",
    "klub": "Jihlava",
-   "zapasy": 26,
+   "zapasy": 27,
    "goly": 8,
    "asistence": 14,
    "body": 22
@@ -127,7 +127,7 @@
    "poradi": 14,
    "hrac": "Šimon Jenáček",
    "klub": "Vsetín",
-   "zapasy": 26,
+   "zapasy": 27,
    "goly": 4,
    "asistence": 18,
    "body": 22
@@ -181,7 +181,7 @@
    "poradi": 20,
    "hrac": "Matouš Menšík",
    "klub": "Jihlava",
-   "zapasy": 26,
+   "zapasy": 27,
    "goly": 10,
    "asistence": 10,
    "body": 20
