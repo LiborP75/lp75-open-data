@@ -3,7 +3,7 @@
  "source_url": "https://sazkyweb.cz/maxa-liga-2026-27.html",
  "title": "Maxa liga 2026/27 — tabulka",
  "license": "CC BY 4.0 — uveďte zdroj SazkyWeb.cz s odkazem",
- "updated": "2026-11-30T06:46:00+01:00",
+ "updated": "2026-12-02T06:47:00+01:00",
  "tabulka": [
   {
    "poradi": 1,
@@ -74,24 +74,24 @@
   {
    "poradi": 7,
    "tym": "Kolín",
-   "zapasy": 26,
+   "zapasy": 27,
    "vyhry": 9,
    "vyhry_prodl": 5,
    "prohry_prodl": 4,
-   "prohry": 8,
-   "skore": "67:63",
+   "prohry": 9,
+   "skore": "68:69",
    "body": 41
   },
   {
    "poradi": 8,
    "tym": "Frýdek-Místek",
-   "zapasy": 27,
-   "vyhry": 7,
+   "zapasy": 28,
+   "vyhry": 8,
    "vyhry_prodl": 5,
    "prohry_prodl": 4,
    "prohry": 11,
-   "skore": "78:85",
-   "body": 35
+   "skore": "84:86",
+   "body": 38
   },
   {
    "poradi": 9,

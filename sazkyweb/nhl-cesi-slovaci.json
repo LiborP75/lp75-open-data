@@ -3,7 +3,7 @@
  "source_url": "https://sazkyweb.cz/nhl-2026-27.html",
  "title": "Češi a Slováci v NHL 2026/27",
  "license": "CC BY 4.0 — uveďte zdroj SazkyWeb.cz s odkazem",
- "updated": "2026-11-30T06:46:00+01:00",
+ "updated": "2026-12-02T06:47:00+01:00",
  "poznamka": "Soupisky po škrtech před startem (ČTK, NHL); statistiky sčítané z denních přehledů SazkyWeb.",
  "hraci": [
   {
@@ -39,10 +39,10 @@
    "pozice": "útočník",
    "nhl_id": 8478401,
    "sezona_2026_27": {
-    "zapasy": 24,
-    "goly": 6,
-    "asistence": 12,
-    "body": 18
+    "zapasy": 25,
+    "goly": 7,
+    "asistence": 13,
+    "body": 20
    }
   },
   {
@@ -117,7 +117,7 @@
    "pozice": "obránce",
    "nhl_id": 8483766,
    "sezona_2026_27": {
-    "zapasy": 14,
+    "zapasy": 15,
     "goly": 0,
     "asistence": 1,
     "body": 1
@@ -156,7 +156,7 @@
    "pozice": "útočník",
    "nhl_id": 8482877,
    "sezona_2026_27": {
-    "zapasy": 18,
+    "zapasy": 19,
     "goly": 2,
     "asistence": 1,
     "body": 3
@@ -182,9 +182,9 @@
    "pozice": "brankář",
    "nhl_id": 8478435,
    "sezona_2026_27": {
-    "zapasy": 14,
-    "zakroky": 316,
-    "strely_proti": 360,
+    "zapasy": 15,
+    "zakroky": 344,
+    "strely_proti": 391,
     "vyhry": 5
    }
   },
@@ -208,10 +208,10 @@
    "pozice": "brankář",
    "nhl_id": 8478872,
    "sezona_2026_27": {
-    "zapasy": 18,
-    "zakroky": 359,
-    "strely_proti": 414,
-    "vyhry": 8
+    "zapasy": 19,
+    "zakroky": 390,
+    "strely_proti": 445,
+    "vyhry": 9
    }
   },
   {
@@ -234,10 +234,10 @@
    "pozice": "obránce",
    "nhl_id": 8479425,
    "sezona_2026_27": {
-    "zapasy": 27,
+    "zapasy": 28,
     "goly": 2,
-    "asistence": 15,
-    "body": 17
+    "asistence": 16,
+    "body": 18
    }
   },
   {
@@ -299,7 +299,7 @@
    "pozice": "útočník",
    "nhl_id": 8483515,
    "sezona_2026_27": {
-    "zapasy": 27,
+    "zapasy": 28,
     "goly": 3,
     "asistence": 12,
     "body": 15

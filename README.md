@@ -22,6 +22,7 @@ The files are copies of the data the sites publish themselves under `/data/`; th
 | [`sazkyweb/simulace-sezony.json`](sazkyweb/simulace-sezony.json) | Season simulations (20,000 runs): title, top 4 and relegation chances in the Premier League, LaLiga, Serie A, Bundesliga and Ligue 1 | [sazkyweb.cz/premier-league.html](https://sazkyweb.cz/premier-league.html) |
 | [`sazkyweb/simulace-extraliga.json`](sazkyweb/simulace-extraliga.json) | Czech Extraliga season simulation | [sazkyweb.cz/extraliga-2026-27.html](https://sazkyweb.cz/extraliga-2026-27.html) |
 | [`sazkyweb/simulace-maxa.json`](sazkyweb/simulace-maxa.json) | Maxa liga season simulation | [sazkyweb.cz/maxa-liga-2026-27.html](https://sazkyweb.cz/maxa-liga-2026-27.html) |
+| [`eurofootballpicks/fpl-fixtures.json`](eurofootballpicks/fpl-fixtures.json) | FPL fixture ratings: expected goals, clean sheet and win chance for every Premier League team over the next three gameweeks | [eurofootballpicks.com/fpl-fixtures.html](https://eurofootballpicks.com/fpl-fixtures.html) |
 
 All files are UTF-8 JSON. Each file says when it was updated; most also say where the data comes from.
 

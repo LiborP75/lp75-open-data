@@ -6,909 +6,909 @@
   {
    "liga": "Premier League",
    "stranka": "https://sazkyweb.cz/premier-league.html#kdo-vyhraje",
-   "datum": "2026-11-18",
+   "datum": "2026-12-01",
    "simulaci": 20000,
-   "zbyva_zapasu": 280,
+   "zbyva_zapasu": 260,
    "tymy": [
     {
      "tym": "Arsenal",
-     "body": 27,
-     "zapasy": 10,
-     "ocekavane_body": 85.6,
-     "sance_titul": 0.6903,
-     "sance_top4": 0.9887,
+     "body": 29,
+     "zapasy": 12,
+     "ocekavane_body": 82.3,
+     "sance_titul": 0.6613,
+     "sance_top4": 0.9704,
      "sance_posledni3": 0.0
     },
     {
      "tym": "Manchester City",
-     "body": 21,
-     "zapasy": 10,
-     "ocekavane_body": 75.1,
-     "sance_titul": 0.1699,
-     "sance_top4": 0.8652,
-     "sance_posledni3": 0.0
+     "body": 23,
+     "zapasy": 12,
+     "ocekavane_body": 72.7,
+     "sance_titul": 0.1676,
+     "sance_top4": 0.7859,
+     "sance_posledni3": 0.0001
     },
     {
      "tym": "Brighton",
      "body": 22,
-     "zapasy": 10,
-     "ocekavane_body": 72.3,
-     "sance_titul": 0.1057,
-     "sance_top4": 0.7943,
-     "sance_posledni3": 0.0001
+     "zapasy": 12,
+     "ocekavane_body": 67.2,
+     "sance_titul": 0.063,
+     "sance_top4": 0.5779,
+     "sance_posledni3": 0.0003
     },
     {
      "tym": "Liverpool",
-     "body": 18,
-     "zapasy": 10,
-     "ocekavane_body": 63.2,
-     "sance_titul": 0.0161,
-     "sance_top4": 0.4193,
-     "sance_posledni3": 0.0034
+     "body": 22,
+     "zapasy": 12,
+     "ocekavane_body": 66.3,
+     "sance_titul": 0.0511,
+     "sance_top4": 0.5234,
+     "sance_posledni3": 0.0005
     },
     {
      "tym": "Bournemouth",
-     "body": 15,
-     "zapasy": 10,
-     "ocekavane_body": 59.2,
-     "sance_titul": 0.0084,
-     "sance_top4": 0.2539,
-     "sance_posledni3": 0.0086
+     "body": 21,
+     "zapasy": 12,
+     "ocekavane_body": 62.9,
+     "sance_titul": 0.0242,
+     "sance_top4": 0.3608,
+     "sance_posledni3": 0.0014
+    },
+    {
+     "tym": "Brentford",
+     "body": 20,
+     "zapasy": 12,
+     "ocekavane_body": 61.6,
+     "sance_titul": 0.0195,
+     "sance_top4": 0.3161,
+     "sance_posledni3": 0.0023
+    },
+    {
+     "tym": "Leeds United",
+     "body": 20,
+     "zapasy": 12,
+     "ocekavane_body": 58.8,
+     "sance_titul": 0.009,
+     "sance_top4": 0.2069,
+     "sance_posledni3": 0.0048
+    },
+    {
+     "tym": "Tottenham",
+     "body": 18,
+     "zapasy": 12,
+     "ocekavane_body": 52.0,
+     "sance_titul": 0.0015,
+     "sance_top4": 0.0586,
+     "sance_posledni3": 0.029
     },
     {
      "tym": "Chelsea",
      "body": 16,
-     "zapasy": 10,
-     "ocekavane_body": 56.6,
-     "sance_titul": 0.0037,
-     "sance_top4": 0.1768,
-     "sance_posledni3": 0.0183
-    },
-    {
-     "tym": "Brentford",
-     "body": 14,
-     "zapasy": 10,
-     "ocekavane_body": 54.9,
-     "sance_titul": 0.0026,
-     "sance_top4": 0.1346,
-     "sance_posledni3": 0.0271
-    },
-    {
-     "tym": "Everton",
-     "body": 16,
-     "zapasy": 10,
-     "ocekavane_body": 52.3,
+     "zapasy": 12,
+     "ocekavane_body": 51.2,
      "sance_titul": 0.0011,
-     "sance_top4": 0.0816,
-     "sance_posledni3": 0.0421
-    },
-    {
-     "tym": "Leeds United",
-     "body": 14,
-     "zapasy": 10,
-     "ocekavane_body": 51.5,
-     "sance_titul": 0.0008,
-     "sance_top4": 0.0672,
-     "sance_posledni3": 0.0495
+     "sance_top4": 0.051,
+     "sance_posledni3": 0.0488
     },
     {
      "tym": "Aston Villa",
-     "body": 13,
-     "zapasy": 10,
-     "ocekavane_body": 50.7,
-     "sance_titul": 0.0007,
-     "sance_top4": 0.0622,
-     "sance_posledni3": 0.0729
+     "body": 15,
+     "zapasy": 12,
+     "ocekavane_body": 50.9,
+     "sance_titul": 0.0006,
+     "sance_top4": 0.0485,
+     "sance_posledni3": 0.0503
     },
     {
      "tym": "Nottingham Forest",
-     "body": 9,
-     "zapasy": 10,
-     "ocekavane_body": 48.8,
+     "body": 12,
+     "zapasy": 12,
+     "ocekavane_body": 48.7,
+     "sance_titul": 0.0003,
+     "sance_top4": 0.0264,
+     "sance_posledni3": 0.0807
+    },
+    {
+     "tym": "Everton",
+     "body": 17,
+     "zapasy": 12,
+     "ocekavane_body": 48.2,
      "sance_titul": 0.0001,
-     "sance_top4": 0.0423,
-     "sance_posledni3": 0.0926
+     "sance_top4": 0.0223,
+     "sance_posledni3": 0.0808
+    },
+    {
+     "tym": "Newcastle",
+     "body": 16,
+     "zapasy": 12,
+     "ocekavane_body": 47.5,
+     "sance_titul": 0.0004,
+     "sance_top4": 0.0213,
+     "sance_posledni3": 0.1004
+    },
+    {
+     "tym": "Hull City",
+     "body": 17,
+     "zapasy": 12,
+     "ocekavane_body": 46.4,
+     "sance_titul": 0.0001,
+     "sance_top4": 0.0143,
+     "sance_posledni3": 0.1108
+    },
+    {
+     "tym": "Fulham",
+     "body": 11,
+     "zapasy": 12,
+     "ocekavane_body": 42.8,
+     "sance_titul": 0.0001,
+     "sance_top4": 0.0053,
+     "sance_posledni3": 0.2119
     },
     {
      "tym": "Manchester United",
      "body": 8,
-     "zapasy": 10,
-     "ocekavane_body": 47.8,
-     "sance_titul": 0.0001,
-     "sance_top4": 0.0401,
-     "sance_posledni3": 0.1239
-    },
-    {
-     "tym": "Tottenham",
-     "body": 12,
-     "zapasy": 10,
-     "ocekavane_body": 46.3,
-     "sance_titul": 0.0003,
-     "sance_top4": 0.0217,
-     "sance_posledni3": 0.1368
-    },
-    {
-     "tym": "Fulham",
-     "body": 10,
-     "zapasy": 10,
-     "ocekavane_body": 44.8,
+     "zapasy": 12,
+     "ocekavane_body": 41.8,
      "sance_titul": 0.0,
-     "sance_top4": 0.016,
-     "sance_posledni3": 0.1724
-    },
-    {
-     "tym": "Newcastle",
-     "body": 12,
-     "zapasy": 10,
-     "ocekavane_body": 44.2,
-     "sance_titul": 0.0001,
-     "sance_top4": 0.0143,
-     "sance_posledni3": 0.2051
+     "sance_top4": 0.0064,
+     "sance_posledni3": 0.2798
     },
     {
      "tym": "Sunderland",
-     "body": 8,
-     "zapasy": 10,
-     "ocekavane_body": 42.4,
+     "body": 9,
+     "zapasy": 12,
+     "ocekavane_body": 39.8,
      "sance_titul": 0.0,
-     "sance_top4": 0.0067,
-     "sance_posledni3": 0.2692
-    },
-    {
-     "tym": "Hull City",
-     "body": 11,
-     "zapasy": 10,
-     "ocekavane_body": 41.4,
-     "sance_titul": 0.0001,
-     "sance_top4": 0.0063,
-     "sance_posledni3": 0.2862
+     "sance_top4": 0.0021,
+     "sance_posledni3": 0.3466
     },
     {
      "tym": "Ipswich",
-     "body": 11,
-     "zapasy": 10,
-     "ocekavane_body": 41.3,
+     "body": 12,
+     "zapasy": 12,
+     "ocekavane_body": 38.4,
      "sance_titul": 0.0,
-     "sance_top4": 0.0067,
-     "sance_posledni3": 0.3229
+     "sance_top4": 0.0014,
+     "sance_posledni3": 0.425
     },
     {
      "tym": "Coventry",
-     "body": 9,
-     "zapasy": 10,
-     "ocekavane_body": 36.8,
+     "body": 12,
+     "zapasy": 12,
+     "ocekavane_body": 37.1,
      "sance_titul": 0.0,
-     "sance_top4": 0.0014,
-     "sance_posledni3": 0.5161
+     "sance_top4": 0.001,
+     "sance_posledni3": 0.4951
     },
     {
      "tym": "Crystal Palace",
      "body": 7,
-     "zapasy": 10,
-     "ocekavane_body": 33.9,
+     "zapasy": 12,
+     "ocekavane_body": 31.9,
      "sance_titul": 0.0,
-     "sance_top4": 0.0006,
-     "sance_posledni3": 0.6529
+     "sance_top4": 0.0001,
+     "sance_posledni3": 0.731
     }
    ]
   },
   {
    "liga": "LaLiga",
    "stranka": "https://sazkyweb.cz/la-liga.html#kdo-vyhraje",
-   "datum": "2026-11-18",
+   "datum": "2026-12-01",
    "simulaci": 20000,
-   "zbyva_zapasu": 261,
+   "zbyva_zapasu": 241,
    "tymy": [
     {
      "tym": "Barcelona",
-     "body": 33,
-     "zapasy": 12,
-     "ocekavane_body": 96.6,
-     "sance_titul": 0.7649,
-     "sance_top4": 0.9998,
+     "body": 39,
+     "zapasy": 14,
+     "ocekavane_body": 98.3,
+     "sance_titul": 0.8703,
+     "sance_top4": 1.0,
      "sance_posledni3": 0.0
     },
     {
      "tym": "Real Madrid",
-     "body": 30,
-     "zapasy": 12,
-     "ocekavane_body": 89.1,
-     "sance_titul": 0.2223,
-     "sance_top4": 0.997,
+     "body": 33,
+     "zapasy": 14,
+     "ocekavane_body": 86.5,
+     "sance_titul": 0.1022,
+     "sance_top4": 0.9954,
      "sance_posledni3": 0.0
     },
     {
      "tym": "Atlético Madrid",
-     "body": 28,
-     "zapasy": 12,
-     "ocekavane_body": 75.7,
-     "sance_titul": 0.0121,
-     "sance_top4": 0.8801,
+     "body": 34,
+     "zapasy": 14,
+     "ocekavane_body": 80.4,
+     "sance_titul": 0.0273,
+     "sance_top4": 0.9672,
      "sance_posledni3": 0.0
     },
     {
      "tym": "Betis Sevilla",
-     "body": 26,
-     "zapasy": 12,
-     "ocekavane_body": 66.4,
-     "sance_titul": 0.0004,
-     "sance_top4": 0.5024,
-     "sance_posledni3": 0.0001
+     "body": 27,
+     "zapasy": 14,
+     "ocekavane_body": 62.6,
+     "sance_titul": 0.0001,
+     "sance_top4": 0.3561,
+     "sance_posledni3": 0.0006
     },
     {
      "tym": "Villarreal",
-     "body": 15,
-     "zapasy": 12,
-     "ocekavane_body": 61.2,
+     "body": 18,
+     "zapasy": 14,
+     "ocekavane_body": 60.6,
      "sance_titul": 0.0001,
-     "sance_top4": 0.2804,
-     "sance_posledni3": 0.0014
+     "sance_top4": 0.2934,
+     "sance_posledni3": 0.0018
+    },
+    {
+     "tym": "Athletic Bilbao",
+     "body": 19,
+     "zapasy": 13,
+     "ocekavane_body": 55.5,
+     "sance_titul": 0.0,
+     "sance_top4": 0.125,
+     "sance_posledni3": 0.0067
     },
     {
      "tym": "Real Sociedad",
      "body": 22,
-     "zapasy": 12,
-     "ocekavane_body": 57.4,
-     "sance_titul": 0.0001,
-     "sance_top4": 0.1396,
-     "sance_posledni3": 0.0063
-    },
-    {
-     "tym": "Athletic Bilbao",
-     "body": 16,
-     "zapasy": 11,
-     "ocekavane_body": 54.5,
-     "sance_titul": 0.0001,
-     "sance_top4": 0.0904,
-     "sance_posledni3": 0.0121
+     "zapasy": 14,
+     "ocekavane_body": 54.0,
+     "sance_titul": 0.0,
+     "sance_top4": 0.0814,
+     "sance_posledni3": 0.0134
     },
     {
      "tym": "Sevilla FC",
-     "body": 18,
-     "zapasy": 12,
-     "ocekavane_body": 50.5,
+     "body": 22,
+     "zapasy": 14,
+     "ocekavane_body": 53.9,
      "sance_titul": 0.0,
-     "sance_top4": 0.0352,
-     "sance_posledni3": 0.0334
+     "sance_top4": 0.0766,
+     "sance_posledni3": 0.0097
     },
     {
-     "tym": "Deportivo A Coruña",
-     "body": 15,
-     "zapasy": 12,
-     "ocekavane_body": 47.5,
+     "tym": "Alavés",
+     "body": 19,
+     "zapasy": 14,
+     "ocekavane_body": 51.4,
      "sance_titul": 0.0,
-     "sance_top4": 0.0158,
-     "sance_posledni3": 0.0627
+     "sance_top4": 0.0491,
+     "sance_posledni3": 0.0237
+    },
+    {
+     "tym": "Rayo Vallecano",
+     "body": 15,
+     "zapasy": 13,
+     "ocekavane_body": 46.9,
+     "sance_titul": 0.0,
+     "sance_top4": 0.0154,
+     "sance_posledni3": 0.0776
+    },
+    {
+     "tym": "Racing Santander",
+     "body": 20,
+     "zapasy": 14,
+     "ocekavane_body": 45.9,
+     "sance_titul": 0.0,
+     "sance_top4": 0.0127,
+     "sance_posledni3": 0.0973
+    },
+    {
+     "tym": "Espanyol",
+     "body": 16,
+     "zapasy": 14,
+     "ocekavane_body": 45.6,
+     "sance_titul": 0.0,
+     "sance_top4": 0.0087,
+     "sance_posledni3": 0.0781
+    },
+    {
+     "tym": "Osasuna",
+     "body": 16,
+     "zapasy": 14,
+     "ocekavane_body": 43.8,
+     "sance_titul": 0.0,
+     "sance_top4": 0.0051,
+     "sance_posledni3": 0.1368
     },
     {
      "tym": "Celta Vigo",
      "body": 13,
-     "zapasy": 12,
-     "ocekavane_body": 46.8,
+     "zapasy": 14,
+     "ocekavane_body": 43.7,
      "sance_titul": 0.0,
-     "sance_top4": 0.0134,
-     "sance_posledni3": 0.0691
+     "sance_top4": 0.0054,
+     "sance_posledni3": 0.1215
     },
     {
-     "tym": "Rayo Vallecano",
-     "body": 12,
-     "zapasy": 11,
-     "ocekavane_body": 46.4,
+     "tym": "Deportivo A Coruña",
+     "body": 15,
+     "zapasy": 14,
+     "ocekavane_body": 42.6,
      "sance_titul": 0.0,
-     "sance_top4": 0.0163,
-     "sance_posledni3": 0.1011
-    },
-    {
-     "tym": "Alavés",
-     "body": 13,
-     "zapasy": 12,
-     "ocekavane_body": 45.0,
-     "sance_titul": 0.0,
-     "sance_top4": 0.0088,
-     "sance_posledni3": 0.1181
-    },
-    {
-     "tym": "Espanyol",
-     "body": 12,
-     "zapasy": 12,
-     "ocekavane_body": 43.9,
-     "sance_titul": 0.0,
-     "sance_top4": 0.0065,
-     "sance_posledni3": 0.1335
-    },
-    {
-     "tym": "Osasuna",
-     "body": 12,
-     "zapasy": 12,
-     "ocekavane_body": 42.1,
-     "sance_titul": 0.0,
-     "sance_top4": 0.0043,
-     "sance_posledni3": 0.2107
+     "sance_top4": 0.0047,
+     "sance_posledni3": 0.1648
     },
     {
      "tym": "Elche",
-     "body": 10,
-     "zapasy": 12,
-     "ocekavane_body": 41.9,
-     "sance_titul": 0.0,
-     "sance_top4": 0.0034,
-     "sance_posledni3": 0.2114
-    },
-    {
-     "tym": "Racing Santander",
-     "body": 14,
-     "zapasy": 12,
-     "ocekavane_body": 40.8,
-     "sance_titul": 0.0,
-     "sance_top4": 0.0034,
-     "sance_posledni3": 0.2652
-    },
-    {
-     "tym": "Levante",
      "body": 11,
-     "zapasy": 12,
-     "ocekavane_body": 40.7,
+     "zapasy": 14,
+     "ocekavane_body": 39.8,
      "sance_titul": 0.0,
-     "sance_top4": 0.0024,
-     "sance_posledni3": 0.256
-    },
-    {
-     "tym": "Getafe",
-     "body": 12,
-     "zapasy": 12,
-     "ocekavane_body": 38.4,
-     "sance_titul": 0.0,
-     "sance_top4": 0.0003,
-     "sance_posledni3": 0.3442
+     "sance_top4": 0.0014,
+     "sance_posledni3": 0.2756
     },
     {
      "tym": "Valencia",
-     "body": 9,
-     "zapasy": 12,
-     "ocekavane_body": 37.1,
+     "body": 13,
+     "zapasy": 14,
+     "ocekavane_body": 39.3,
      "sance_titul": 0.0,
-     "sance_top4": 0.0004,
-     "sance_posledni3": 0.4135
+     "sance_top4": 0.0011,
+     "sance_posledni3": 0.2977
+    },
+    {
+     "tym": "Levante",
+     "body": 12,
+     "zapasy": 14,
+     "ocekavane_body": 38.4,
+     "sance_titul": 0.0,
+     "sance_top4": 0.001,
+     "sance_posledni3": 0.3418
+    },
+    {
+     "tym": "Getafe",
+     "body": 13,
+     "zapasy": 14,
+     "ocekavane_body": 35.4,
+     "sance_titul": 0.0,
+     "sance_top4": 0.0001,
+     "sance_posledni3": 0.506
     },
     {
      "tym": "Málaga",
      "body": 5,
-     "zapasy": 12,
-     "ocekavane_body": 29.6,
+     "zapasy": 14,
+     "ocekavane_body": 27.4,
      "sance_titul": 0.0,
-     "sance_top4": 0.0001,
-     "sance_posledni3": 0.7613
+     "sance_top4": 0.0,
+     "sance_posledni3": 0.8468
     }
    ]
   },
   {
    "liga": "Serie A",
    "stranka": "https://sazkyweb.cz/serie-a.html#kdo-vyhraje",
-   "datum": "2026-11-18",
+   "datum": "2026-12-01",
    "simulaci": 20000,
-   "zbyva_zapasu": 270,
+   "zbyva_zapasu": 250,
    "tymy": [
     {
      "tym": "Inter Milán",
-     "body": 28,
-     "zapasy": 11,
-     "ocekavane_body": 88.9,
-     "sance_titul": 0.6122,
-     "sance_top4": 0.9727,
+     "body": 32,
+     "zapasy": 13,
+     "ocekavane_body": 87.7,
+     "sance_titul": 0.4888,
+     "sance_top4": 0.9557,
      "sance_posledni3": 0.0
     },
     {
      "tym": "AS Řím",
-     "body": 27,
-     "zapasy": 11,
-     "ocekavane_body": 82.7,
-     "sance_titul": 0.2556,
-     "sance_top4": 0.8932,
+     "body": 33,
+     "zapasy": 13,
+     "ocekavane_body": 85.0,
+     "sance_titul": 0.3327,
+     "sance_top4": 0.922,
      "sance_posledni3": 0.0
     },
     {
      "tym": "Como",
-     "body": 23,
-     "zapasy": 11,
-     "ocekavane_body": 74.4,
-     "sance_titul": 0.0534,
-     "sance_top4": 0.6179,
+     "body": 29,
+     "zapasy": 13,
+     "ocekavane_body": 77.5,
+     "sance_titul": 0.0775,
+     "sance_top4": 0.694,
      "sance_posledni3": 0.0
     },
     {
      "tym": "Lazio",
-     "body": 29,
-     "zapasy": 11,
-     "ocekavane_body": 72.2,
-     "sance_titul": 0.0382,
-     "sance_top4": 0.5071,
+     "body": 35,
+     "zapasy": 13,
+     "ocekavane_body": 75.6,
+     "sance_titul": 0.059,
+     "sance_top4": 0.5871,
      "sance_posledni3": 0.0
     },
     {
      "tym": "AC Milán",
-     "body": 24,
-     "zapasy": 11,
-     "ocekavane_body": 70.6,
-     "sance_titul": 0.0268,
-     "sance_top4": 0.441,
+     "body": 30,
+     "zapasy": 13,
+     "ocekavane_body": 74.1,
+     "sance_titul": 0.037,
+     "sance_top4": 0.5213,
      "sance_posledni3": 0.0
     },
     {
      "tym": "Juventus",
-     "body": 18,
-     "zapasy": 11,
-     "ocekavane_body": 66.9,
-     "sance_titul": 0.0092,
-     "sance_top4": 0.2776,
-     "sance_posledni3": 0.0
+     "body": 21,
+     "zapasy": 13,
+     "ocekavane_body": 65.9,
+     "sance_titul": 0.0035,
+     "sance_top4": 0.1575,
+     "sance_posledni3": 0.0001
     },
     {
      "tym": "Neapol",
-     "body": 15,
-     "zapasy": 11,
-     "ocekavane_body": 63.9,
-     "sance_titul": 0.0034,
-     "sance_top4": 0.1844,
-     "sance_posledni3": 0.0003
+     "body": 19,
+     "zapasy": 13,
+     "ocekavane_body": 64.2,
+     "sance_titul": 0.0015,
+     "sance_top4": 0.1187,
+     "sance_posledni3": 0.0001
     },
     {
      "tym": "Bologna",
-     "body": 17,
-     "zapasy": 11,
-     "ocekavane_body": 57.1,
-     "sance_titul": 0.0005,
-     "sance_top4": 0.0542,
-     "sance_posledni3": 0.0032
+     "body": 19,
+     "zapasy": 13,
+     "ocekavane_body": 54.9,
+     "sance_titul": 0.0001,
+     "sance_top4": 0.0165,
+     "sance_posledni3": 0.003
     },
     {
      "tym": "Frosinone",
-     "body": 20,
-     "zapasy": 11,
+     "body": 23,
+     "zapasy": 13,
      "ocekavane_body": 54.1,
-     "sance_titul": 0.0004,
-     "sance_top4": 0.0302,
-     "sance_posledni3": 0.0088
+     "sance_titul": 0.0001,
+     "sance_top4": 0.0146,
+     "sance_posledni3": 0.0042
     },
     {
      "tym": "Atalanta",
-     "body": 14,
-     "zapasy": 11,
-     "ocekavane_body": 51.7,
-     "sance_titul": 0.0001,
-     "sance_top4": 0.0152,
-     "sance_posledni3": 0.0191
+     "body": 18,
+     "zapasy": 13,
+     "ocekavane_body": 52.9,
+     "sance_titul": 0.0,
+     "sance_top4": 0.0115,
+     "sance_posledni3": 0.0083
+    },
+    {
+     "tym": "FC Janov",
+     "body": 16,
+     "zapasy": 13,
+     "ocekavane_body": 44.8,
+     "sance_titul": 0.0,
+     "sance_top4": 0.0006,
+     "sance_posledni3": 0.0548
     },
     {
      "tym": "Cagliari",
      "body": 16,
-     "zapasy": 11,
-     "ocekavane_body": 45.2,
-     "sance_titul": 0.0,
-     "sance_top4": 0.0021,
-     "sance_posledni3": 0.0729
-    },
-    {
-     "tym": "FC Janov",
-     "body": 13,
-     "zapasy": 11,
+     "zapasy": 13,
      "ocekavane_body": 43.5,
      "sance_titul": 0.0,
-     "sance_top4": 0.0011,
-     "sance_posledni3": 0.1008
+     "sance_top4": 0.0001,
+     "sance_posledni3": 0.0788
     },
     {
      "tym": "FC Turín",
      "body": 14,
-     "zapasy": 11,
-     "ocekavane_body": 43.2,
+     "zapasy": 13,
+     "ocekavane_body": 40.7,
      "sance_titul": 0.0,
-     "sance_top4": 0.0011,
-     "sance_posledni3": 0.1072
+     "sance_top4": 0.0001,
+     "sance_posledni3": 0.1361
     },
     {
      "tym": "Fiorentina",
      "body": 9,
-     "zapasy": 11,
-     "ocekavane_body": 42.9,
+     "zapasy": 13,
+     "ocekavane_body": 39.6,
      "sance_titul": 0.0,
-     "sance_top4": 0.0018,
-     "sance_posledni3": 0.1301
-    },
-    {
-     "tym": "Sassuolo",
-     "body": 8,
-     "zapasy": 11,
-     "ocekavane_body": 38.5,
-     "sance_titul": 0.0,
-     "sance_top4": 0.0003,
-     "sance_posledni3": 0.2603
+     "sance_top4": 0.0001,
+     "sance_posledni3": 0.1817
     },
     {
      "tym": "Monza",
-     "body": 7,
-     "zapasy": 11,
-     "ocekavane_body": 37.8,
+     "body": 10,
+     "zapasy": 13,
+     "ocekavane_body": 38.5,
      "sance_titul": 0.0,
      "sance_top4": 0.0001,
-     "sance_posledni3": 0.2728
+     "sance_posledni3": 0.2161
+    },
+    {
+     "tym": "Sassuolo",
+     "body": 9,
+     "zapasy": 13,
+     "ocekavane_body": 37.0,
+     "sance_titul": 0.0,
+     "sance_top4": 0.0001,
+     "sance_posledni3": 0.2862
+    },
+    {
+     "tym": "Udinese",
+     "body": 9,
+     "zapasy": 13,
+     "ocekavane_body": 35.4,
+     "sance_titul": 0.0,
+     "sance_top4": 0.0,
+     "sance_posledni3": 0.3499
     },
     {
      "tym": "Lecce",
      "body": 10,
-     "zapasy": 11,
-     "ocekavane_body": 34.5,
+     "zapasy": 13,
+     "ocekavane_body": 33.0,
      "sance_titul": 0.0,
      "sance_top4": 0.0,
-     "sance_posledni3": 0.4237
+     "sance_posledni3": 0.4747
     },
     {
      "tym": "Venezia",
-     "body": 6,
-     "zapasy": 11,
-     "ocekavane_body": 33.4,
-     "sance_titul": 0.0,
-     "sance_top4": 0.0,
-     "sance_posledni3": 0.4721
-    },
-    {
-     "tym": "Udinese",
-     "body": 5,
-     "zapasy": 11,
-     "ocekavane_body": 32.3,
+     "body": 7,
+     "zapasy": 13,
+     "ocekavane_body": 32.5,
      "sance_titul": 0.0,
      "sance_top4": 0.0001,
-     "sance_posledni3": 0.5211
+     "sance_posledni3": 0.4938
     },
     {
      "tym": "Parma",
      "body": 8,
-     "zapasy": 11,
-     "ocekavane_body": 30.6,
+     "zapasy": 13,
+     "ocekavane_body": 28.1,
      "sance_titul": 0.0,
      "sance_top4": 0.0,
-     "sance_posledni3": 0.6075
+     "sance_posledni3": 0.7125
     }
    ]
   },
   {
    "liga": "Bundesliga",
    "stranka": "https://sazkyweb.cz/bundesliga.html#kdo-vyhraje",
-   "datum": "2026-11-18",
+   "datum": "2026-12-01",
    "simulaci": 20000,
-   "zbyva_zapasu": 225,
+   "zbyva_zapasu": 207,
    "tymy": [
     {
      "tym": "Bayern Mnichov",
-     "body": 21,
-     "zapasy": 9,
-     "ocekavane_body": 84.8,
-     "sance_titul": 0.9199,
-     "sance_top4": 0.9994,
-     "sance_posledni3": 0.0
-    },
-    {
-     "tym": "Dortmund",
-     "body": 21,
-     "zapasy": 9,
-     "ocekavane_body": 68.3,
-     "sance_titul": 0.0498,
-     "sance_top4": 0.8506,
+     "body": 23,
+     "zapasy": 11,
+     "ocekavane_body": 80.0,
+     "sance_titul": 0.8134,
+     "sance_top4": 0.9951,
      "sance_posledni3": 0.0
     },
     {
      "tym": "RB Lipsko",
-     "body": 18,
-     "zapasy": 9,
-     "ocekavane_body": 63.9,
-     "sance_titul": 0.0193,
-     "sance_top4": 0.7106,
-     "sance_posledni3": 0.0003
+     "body": 22,
+     "zapasy": 11,
+     "ocekavane_body": 66.7,
+     "sance_titul": 0.0785,
+     "sance_top4": 0.8085,
+     "sance_posledni3": 0.0001
+    },
+    {
+     "tym": "Dortmund",
+     "body": 24,
+     "zapasy": 11,
+     "ocekavane_body": 65.7,
+     "sance_titul": 0.0547,
+     "sance_top4": 0.7603,
+     "sance_posledni3": 0.0001
     },
     {
      "tym": "Leverkusen",
-     "body": 16,
-     "zapasy": 9,
-     "ocekavane_body": 58.5,
-     "sance_titul": 0.0054,
-     "sance_top4": 0.4456,
-     "sance_posledni3": 0.0016
+     "body": 22,
+     "zapasy": 11,
+     "ocekavane_body": 64.0,
+     "sance_titul": 0.042,
+     "sance_top4": 0.6867,
+     "sance_posledni3": 0.0
     },
     {
      "tym": "Freiburg",
-     "body": 19,
-     "zapasy": 9,
-     "ocekavane_body": 57.7,
-     "sance_titul": 0.0034,
-     "sance_top4": 0.4101,
-     "sance_posledni3": 0.0014
+     "body": 23,
+     "zapasy": 11,
+     "ocekavane_body": 58.3,
+     "sance_titul": 0.0084,
+     "sance_top4": 0.3815,
+     "sance_posledni3": 0.0006
     },
     {
      "tym": "VfB Stuttgart",
-     "body": 12,
-     "zapasy": 9,
-     "ocekavane_body": 53.3,
+     "body": 14,
+     "zapasy": 11,
+     "ocekavane_body": 51.5,
      "sance_titul": 0.0013,
-     "sance_top4": 0.244,
-     "sance_posledni3": 0.0092
+     "sance_top4": 0.1436,
+     "sance_posledni3": 0.0112
+    },
+    {
+     "tym": "Werder Brémy",
+     "body": 19,
+     "zapasy": 11,
+     "ocekavane_body": 47.4,
+     "sance_titul": 0.0008,
+     "sance_top4": 0.052,
+     "sance_posledni3": 0.0232
+    },
+    {
+     "tym": "Frankfurt",
+     "body": 16,
+     "zapasy": 11,
+     "ocekavane_body": 46.6,
+     "sance_titul": 0.0003,
+     "sance_top4": 0.0465,
+     "sance_posledni3": 0.0396
+    },
+    {
+     "tym": "Augsburg",
+     "body": 15,
+     "zapasy": 11,
+     "ocekavane_body": 46.2,
+     "sance_titul": 0.0003,
+     "sance_top4": 0.0505,
+     "sance_posledni3": 0.0433
     },
     {
      "tym": "Hoffenheim",
      "body": 12,
-     "zapasy": 9,
-     "ocekavane_body": 50.1,
-     "sance_titul": 0.0004,
-     "sance_top4": 0.1359,
-     "sance_posledni3": 0.0178
-    },
-    {
-     "tym": "Werder Brémy",
-     "body": 15,
-     "zapasy": 9,
-     "ocekavane_body": 46.9,
+     "zapasy": 11,
+     "ocekavane_body": 45.0,
      "sance_titul": 0.0002,
-     "sance_top4": 0.0624,
-     "sance_posledni3": 0.0403
-    },
-    {
-     "tym": "Frankfurt",
-     "body": 12,
-     "zapasy": 9,
-     "ocekavane_body": 44.9,
-     "sance_titul": 0.0001,
-     "sance_top4": 0.0511,
-     "sance_posledni3": 0.0739
+     "sance_top4": 0.0314,
+     "sance_posledni3": 0.0512
     },
     {
      "tym": "Mainz",
-     "body": 10,
-     "zapasy": 9,
-     "ocekavane_body": 42.9,
-     "sance_titul": 0.0,
-     "sance_top4": 0.0323,
-     "sance_posledni3": 0.0952
+     "body": 13,
+     "zapasy": 11,
+     "ocekavane_body": 41.7,
+     "sance_titul": 0.0001,
+     "sance_top4": 0.0154,
+     "sance_posledni3": 0.1019
+    },
+    {
+     "tym": "1. FC Köln",
+     "body": 13,
+     "zapasy": 11,
+     "ocekavane_body": 41.6,
+     "sance_titul": 0.0001,
+     "sance_top4": 0.0141,
+     "sance_posledni3": 0.1037
     },
     {
      "tym": "Elversberg",
      "body": 13,
-     "zapasy": 9,
-     "ocekavane_body": 42.1,
+     "zapasy": 11,
+     "ocekavane_body": 39.0,
      "sance_titul": 0.0,
-     "sance_top4": 0.0246,
-     "sance_posledni3": 0.1163
-    },
-    {
-     "tym": "Augsburg",
-     "body": 9,
-     "zapasy": 9,
-     "ocekavane_body": 39.6,
-     "sance_titul": 0.0,
-     "sance_top4": 0.0144,
-     "sance_posledni3": 0.1866
-    },
-    {
-     "tym": "1. FC Köln",
-     "body": 9,
-     "zapasy": 9,
-     "ocekavane_body": 37.6,
-     "sance_titul": 0.0001,
-     "sance_top4": 0.007,
-     "sance_posledni3": 0.2441
-    },
-    {
-     "tym": "Hamburger SV",
-     "body": 12,
-     "zapasy": 9,
-     "ocekavane_body": 37.4,
-     "sance_titul": 0.0,
-     "sance_top4": 0.004,
-     "sance_posledni3": 0.2677
+     "sance_top4": 0.0055,
+     "sance_posledni3": 0.1822
     },
     {
      "tym": "Paderborn",
-     "body": 10,
-     "zapasy": 9,
-     "ocekavane_body": 36.8,
-     "sance_titul": 0.0,
-     "sance_top4": 0.0051,
-     "sance_posledni3": 0.2762
+     "body": 13,
+     "zapasy": 11,
+     "ocekavane_body": 38.8,
+     "sance_titul": 0.0001,
+     "sance_top4": 0.006,
+     "sance_posledni3": 0.1761
     },
     {
-     "tym": "Schalke",
-     "body": 6,
-     "zapasy": 9,
-     "ocekavane_body": 32.8,
+     "tym": "Hamburger SV",
+     "body": 13,
+     "zapasy": 11,
+     "ocekavane_body": 37.2,
      "sance_titul": 0.0,
-     "sance_top4": 0.0015,
-     "sance_posledni3": 0.4673
+     "sance_top4": 0.0026,
+     "sance_posledni3": 0.2555
     },
     {
      "tym": "Mönchengladbach",
-     "body": 4,
-     "zapasy": 9,
-     "ocekavane_body": 30.7,
+     "body": 5,
+     "zapasy": 11,
+     "ocekavane_body": 30.6,
      "sance_titul": 0.0,
-     "sance_top4": 0.0006,
-     "sance_posledni3": 0.5744
+     "sance_top4": 0.0002,
+     "sance_posledni3": 0.5696
+    },
+    {
+     "tym": "Schalke",
+     "body": 7,
+     "zapasy": 11,
+     "ocekavane_body": 29.5,
+     "sance_titul": 0.0,
+     "sance_top4": 0.0001,
+     "sance_posledni3": 0.6402
     },
     {
      "tym": "Union Berlín",
      "body": 7,
-     "zapasy": 9,
-     "ocekavane_body": 29.9,
+     "zapasy": 11,
+     "ocekavane_body": 26.0,
      "sance_titul": 0.0,
-     "sance_top4": 0.0006,
-     "sance_posledni3": 0.6276
+     "sance_top4": 0.0001,
+     "sance_posledni3": 0.8015
     }
    ]
   },
   {
    "liga": "Ligue 1",
    "stranka": "https://sazkyweb.cz/ligue-1.html#kdo-vyhraje",
-   "datum": "2026-11-18",
+   "datum": "2026-12-01",
    "simulaci": 20000,
-   "zbyva_zapasu": 216,
+   "zbyva_zapasu": 198,
    "tymy": [
     {
      "tym": "Paris SG",
-     "body": 23,
-     "zapasy": 10,
-     "ocekavane_body": 76.7,
-     "sance_titul": 0.8421,
-     "sance_top4": 0.9866,
+     "body": 29,
+     "zapasy": 12,
+     "ocekavane_body": 78.0,
+     "sance_titul": 0.8991,
+     "sance_top4": 0.9944,
      "sance_posledni3": 0.0
+    },
+    {
+     "tym": "Paris FC",
+     "body": 23,
+     "zapasy": 12,
+     "ocekavane_body": 57.9,
+     "sance_titul": 0.029,
+     "sance_top4": 0.4908,
+     "sance_posledni3": 0.0006
+    },
+    {
+     "tym": "Lens",
+     "body": 17,
+     "zapasy": 12,
+     "ocekavane_body": 55.8,
+     "sance_titul": 0.0168,
+     "sance_top4": 0.4054,
+     "sance_posledni3": 0.0018
     },
     {
      "tym": "Lille",
      "body": 21,
-     "zapasy": 10,
-     "ocekavane_body": 59.6,
-     "sance_titul": 0.0427,
-     "sance_top4": 0.5652,
-     "sance_posledni3": 0.0004
-    },
-    {
-     "tym": "Paris FC",
-     "body": 20,
-     "zapasy": 10,
-     "ocekavane_body": 56.9,
-     "sance_titul": 0.0284,
-     "sance_top4": 0.4286,
-     "sance_posledni3": 0.002
+     "zapasy": 12,
+     "ocekavane_body": 55.7,
+     "sance_titul": 0.0118,
+     "sance_top4": 0.3772,
+     "sance_posledni3": 0.0016
     },
     {
      "tym": "Lyon",
-     "body": 17,
-     "zapasy": 10,
-     "ocekavane_body": 56.2,
-     "sance_titul": 0.0221,
-     "sance_top4": 0.4096,
-     "sance_posledni3": 0.0022
-    },
-    {
-     "tym": "Marseille",
-     "body": 18,
-     "zapasy": 10,
-     "ocekavane_body": 55.0,
-     "sance_titul": 0.0208,
-     "sance_top4": 0.355,
-     "sance_posledni3": 0.0043
-    },
-    {
-     "tym": "Lens",
-     "body": 13,
-     "zapasy": 10,
-     "ocekavane_body": 54.7,
-     "sance_titul": 0.0189,
-     "sance_top4": 0.3499,
-     "sance_posledni3": 0.0054
+     "body": 20,
+     "zapasy": 12,
+     "ocekavane_body": 54.9,
+     "sance_titul": 0.0101,
+     "sance_top4": 0.3468,
+     "sance_posledni3": 0.0023
     },
     {
      "tym": "Monaco",
-     "body": 16,
-     "zapasy": 10,
-     "ocekavane_body": 51.8,
-     "sance_titul": 0.007,
-     "sance_top4": 0.2183,
-     "sance_posledni3": 0.0124
+     "body": 20,
+     "zapasy": 12,
+     "ocekavane_body": 54.6,
+     "sance_titul": 0.0098,
+     "sance_top4": 0.3259,
+     "sance_posledni3": 0.0028
     },
     {
-     "tym": "Rennes",
-     "body": 16,
-     "zapasy": 10,
-     "ocekavane_body": 51.0,
-     "sance_titul": 0.0065,
-     "sance_top4": 0.2004,
-     "sance_posledni3": 0.0177
+     "tym": "Marseille",
+     "body": 21,
+     "zapasy": 12,
+     "ocekavane_body": 53.8,
+     "sance_titul": 0.0101,
+     "sance_top4": 0.3093,
+     "sance_posledni3": 0.004
     },
     {
      "tym": "Stade Brestois",
-     "body": 15,
-     "zapasy": 10,
-     "ocekavane_body": 49.7,
-     "sance_titul": 0.0046,
-     "sance_top4": 0.1673,
-     "sance_posledni3": 0.018
+     "body": 21,
+     "zapasy": 12,
+     "ocekavane_body": 53.1,
+     "sance_titul": 0.0069,
+     "sance_top4": 0.2712,
+     "sance_posledni3": 0.0036
     },
     {
      "tym": "Toulouse",
-     "body": 13,
-     "zapasy": 10,
-     "ocekavane_body": 48.9,
-     "sance_titul": 0.0035,
-     "sance_top4": 0.1363,
-     "sance_posledni3": 0.0209
+     "body": 17,
+     "zapasy": 12,
+     "ocekavane_body": 49.8,
+     "sance_titul": 0.0029,
+     "sance_top4": 0.1469,
+     "sance_posledni3": 0.0146
     },
     {
-     "tym": "Lorient",
-     "body": 15,
-     "zapasy": 10,
-     "ocekavane_body": 46.4,
-     "sance_titul": 0.0014,
-     "sance_top4": 0.0768,
-     "sance_posledni3": 0.036
+     "tym": "Rennes",
+     "body": 17,
+     "zapasy": 12,
+     "ocekavane_body": 49.3,
+     "sance_titul": 0.0017,
+     "sance_top4": 0.144,
+     "sance_posledni3": 0.0182
     },
     {
      "tym": "Racing Strasbourg",
-     "body": 10,
-     "zapasy": 10,
-     "ocekavane_body": 44.4,
-     "sance_titul": 0.001,
-     "sance_top4": 0.0585,
-     "sance_posledni3": 0.075
+     "body": 13,
+     "zapasy": 12,
+     "ocekavane_body": 46.0,
+     "sance_titul": 0.0006,
+     "sance_top4": 0.0735,
+     "sance_posledni3": 0.0413
     },
     {
      "tym": "Nice",
-     "body": 17,
-     "zapasy": 10,
-     "ocekavane_body": 43.5,
-     "sance_titul": 0.001,
-     "sance_top4": 0.0395,
-     "sance_posledni3": 0.0775
+     "body": 20,
+     "zapasy": 12,
+     "ocekavane_body": 45.1,
+     "sance_titul": 0.0003,
+     "sance_top4": 0.0532,
+     "sance_posledni3": 0.041
     },
     {
-     "tym": "Auxerre",
-     "body": 10,
-     "zapasy": 10,
-     "ocekavane_body": 35.1,
-     "sance_titul": 0.0001,
-     "sance_top4": 0.0034,
-     "sance_posledni3": 0.3705
+     "tym": "Lorient",
+     "body": 16,
+     "zapasy": 12,
+     "ocekavane_body": 44.5,
+     "sance_titul": 0.0006,
+     "sance_top4": 0.0434,
+     "sance_posledni3": 0.0483
     },
     {
      "tym": "Le Mans",
-     "body": 8,
-     "zapasy": 10,
-     "ocekavane_body": 33.5,
-     "sance_titul": 0.0,
-     "sance_top4": 0.0023,
-     "sance_posledni3": 0.4318
+     "body": 14,
+     "zapasy": 12,
+     "ocekavane_body": 40.3,
+     "sance_titul": 0.0002,
+     "sance_top4": 0.0155,
+     "sance_posledni3": 0.1411
     },
     {
      "tym": "Troyes",
-     "body": 8,
-     "zapasy": 10,
-     "ocekavane_body": 32.6,
+     "body": 11,
+     "zapasy": 12,
+     "ocekavane_body": 33.8,
      "sance_titul": 0.0,
-     "sance_top4": 0.0019,
-     "sance_posledni3": 0.4928
+     "sance_top4": 0.0015,
+     "sance_posledni3": 0.4243
+    },
+    {
+     "tym": "Auxerre",
+     "body": 11,
+     "zapasy": 12,
+     "ocekavane_body": 32.7,
+     "sance_titul": 0.0,
+     "sance_top4": 0.0008,
+     "sance_posledni3": 0.4919
     },
     {
      "tym": "Angers",
      "body": 8,
-     "zapasy": 10,
-     "ocekavane_body": 29.4,
+     "zapasy": 12,
+     "ocekavane_body": 25.8,
      "sance_titul": 0.0,
-     "sance_top4": 0.0003,
-     "sance_posledni3": 0.6636
+     "sance_top4": 0.0001,
+     "sance_posledni3": 0.8434
     },
     {
      "tym": "Le Havre",
      "body": 2,
-     "zapasy": 10,
-     "ocekavane_body": 26.2,
+     "zapasy": 12,
+     "ocekavane_body": 21.8,
      "sance_titul": 0.0,
-     "sance_top4": 0.0001,
-     "sance_posledni3": 0.7695
+     "sance_top4": 0.0,
+     "sance_posledni3": 0.9192
     }
    ]
   }
