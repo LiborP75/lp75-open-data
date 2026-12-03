@@ -4,7 +4,7 @@
  "title": "Tipsport extraliga 2026/27 — kanadské bodování",
  "zdroj": "oficiální statistiky hokej.cz",
  "license": "CC BY 4.0 — uveďte zdroj SazkyWeb.cz s odkazem",
- "updated": "2026-12-02T06:47:00+01:00",
+ "updated": "2026-12-03T06:47:00+01:00",
  "bodovani": [
   {
    "poradi": 1,
@@ -128,6 +128,16 @@
   },
   {
    "poradi": 13,
+   "hrac": "Martin Faško-Rudáš",
+   "klub": "Liberec",
+   "zapasy": 23,
+   "goly": 8,
+   "asistence": 11,
+   "body": 19,
+   "plus_minus": "8"
+  },
+  {
+   "poradi": 14,
    "hrac": "Nicholas Jones",
    "klub": "Karlovy Vary",
    "zapasy": 18,
@@ -137,7 +147,7 @@
    "plus_minus": "2"
   },
   {
-   "poradi": 14,
+   "poradi": 15,
    "hrac": "Tomáš Hyka",
    "klub": "Mladá Boleslav",
    "zapasy": 24,
@@ -145,16 +155,6 @@
    "asistence": 13,
    "body": 19,
    "plus_minus": "-6"
-  },
-  {
-   "poradi": 15,
-   "hrac": "Jan Štencel",
-   "klub": "České Budějovice",
-   "zapasy": 23,
-   "goly": 5,
-   "asistence": 14,
-   "body": 19,
-   "plus_minus": "8"
   }
  ]
 }
