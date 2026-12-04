@@ -4,10 +4,20 @@
  "title": "Tipsport extraliga 2026/27 — kanadské bodování",
  "zdroj": "oficiální statistiky hokej.cz",
  "license": "CC BY 4.0 — uveďte zdroj SazkyWeb.cz s odkazem",
- "updated": "2026-12-03T06:47:00+01:00",
+ "updated": "2026-12-04T06:47:00+01:00",
  "bodovani": [
   {
    "poradi": 1,
+   "hrac": "Libor Hudáček",
+   "klub": "Třinec",
+   "zapasy": 24,
+   "goly": 9,
+   "asistence": 22,
+   "body": 31,
+   "plus_minus": "13"
+  },
+  {
+   "poradi": 2,
    "hrac": "David Tomášek",
    "klub": "Pardubice",
    "zapasy": 24,
@@ -17,7 +27,7 @@
    "plus_minus": "9"
   },
   {
-   "poradi": 2,
+   "poradi": 3,
    "hrac": "Roman Červenka",
    "klub": "Pardubice",
    "zapasy": 21,
@@ -27,17 +37,17 @@
    "plus_minus": "9"
   },
   {
-   "poradi": 3,
-   "hrac": "Libor Hudáček",
-   "klub": "Třinec",
-   "zapasy": 23,
-   "goly": 8,
+   "poradi": 4,
+   "hrac": "Filip Chlapík",
+   "klub": "Sparta Praha",
+   "zapasy": 19,
+   "goly": 4,
    "asistence": 20,
-   "body": 28,
-   "plus_minus": "12"
+   "body": 24,
+   "plus_minus": "9"
   },
   {
-   "poradi": 4,
+   "poradi": 5,
    "hrac": "Róbert Lantoši",
    "klub": "České Budějovice",
    "zapasy": 23,
@@ -47,7 +57,17 @@
    "plus_minus": "-2"
   },
   {
-   "poradi": 5,
+   "poradi": 6,
+   "hrac": "Marko Daňo",
+   "klub": "Třinec",
+   "zapasy": 25,
+   "goly": 10,
+   "asistence": 13,
+   "body": 23,
+   "plus_minus": "6"
+  },
+  {
+   "poradi": 7,
    "hrac": "Matěj Stránský",
    "klub": "Pardubice",
    "zapasy": 24,
@@ -57,17 +77,17 @@
    "plus_minus": "6"
   },
   {
-   "poradi": 6,
+   "poradi": 8,
    "hrac": "Martin Růžička",
    "klub": "Třinec",
-   "zapasy": 24,
+   "zapasy": 25,
    "goly": 6,
    "asistence": 17,
    "body": 23,
-   "plus_minus": "3"
+   "plus_minus": "2"
   },
   {
-   "poradi": 7,
+   "poradi": 9,
    "hrac": "Jiří Smejkal",
    "klub": "Pardubice",
    "zapasy": 24,
@@ -77,17 +97,7 @@
    "plus_minus": "7"
   },
   {
-   "poradi": 8,
-   "hrac": "Filip Chlapík",
-   "klub": "Sparta Praha",
-   "zapasy": 18,
-   "goly": 4,
-   "asistence": 18,
-   "body": 22,
-   "plus_minus": "7"
-  },
-  {
-   "poradi": 9,
+   "poradi": 10,
    "hrac": "Niko Ojamäki",
    "klub": "Kladno",
    "zapasy": 22,
@@ -95,16 +105,6 @@
    "asistence": 10,
    "body": 21,
    "plus_minus": "10"
-  },
-  {
-   "poradi": 10,
-   "hrac": "Marko Daňo",
-   "klub": "Třinec",
-   "zapasy": 24,
-   "goly": 9,
-   "asistence": 12,
-   "body": 21,
-   "plus_minus": "6"
   },
   {
    "poradi": 11,
@@ -128,6 +128,16 @@
   },
   {
    "poradi": 13,
+   "hrac": "Daniel Voženílek",
+   "klub": "Třinec",
+   "zapasy": 25,
+   "goly": 9,
+   "asistence": 10,
+   "body": 19,
+   "plus_minus": "3"
+  },
+  {
+   "poradi": 14,
    "hrac": "Martin Faško-Rudáš",
    "klub": "Liberec",
    "zapasy": 23,
@@ -137,7 +147,7 @@
    "plus_minus": "8"
   },
   {
-   "poradi": 14,
+   "poradi": 15,
    "hrac": "Nicholas Jones",
    "klub": "Karlovy Vary",
    "zapasy": 18,
@@ -145,16 +155,6 @@
    "asistence": 12,
    "body": 19,
    "plus_minus": "2"
-  },
-  {
-   "poradi": 15,
-   "hrac": "Tomáš Hyka",
-   "klub": "Mladá Boleslav",
-   "zapasy": 24,
-   "goly": 6,
-   "asistence": 13,
-   "body": 19,
-   "plus_minus": "-6"
   }
  ]
 }
