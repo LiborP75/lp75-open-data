@@ -4,7 +4,7 @@
  "title": "Tipsport extraliga 2026/27 — kanadské bodování",
  "zdroj": "oficiální statistiky hokej.cz",
  "license": "CC BY 4.0 — uveďte zdroj SazkyWeb.cz s odkazem",
- "updated": "2026-12-04T06:47:00+01:00",
+ "updated": "2026-12-05T06:46:00+01:00",
  "bodovani": [
   {
    "poradi": 1,
@@ -20,20 +20,20 @@
    "poradi": 2,
    "hrac": "David Tomášek",
    "klub": "Pardubice",
-   "zapasy": 24,
-   "goly": 11,
+   "zapasy": 25,
+   "goly": 12,
    "asistence": 18,
-   "body": 29,
+   "body": 30,
    "plus_minus": "9"
   },
   {
    "poradi": 3,
    "hrac": "Roman Červenka",
    "klub": "Pardubice",
-   "zapasy": 21,
+   "zapasy": 22,
    "goly": 6,
-   "asistence": 23,
-   "body": 29,
+   "asistence": 24,
+   "body": 30,
    "plus_minus": "9"
   },
   {
@@ -50,11 +50,11 @@
    "poradi": 5,
    "hrac": "Róbert Lantoši",
    "klub": "České Budějovice",
-   "zapasy": 23,
+   "zapasy": 24,
    "goly": 3,
    "asistence": 21,
    "body": 24,
-   "plus_minus": "-2"
+   "plus_minus": "-3"
   },
   {
    "poradi": 6,
@@ -70,11 +70,11 @@
    "poradi": 7,
    "hrac": "Matěj Stránský",
    "klub": "Pardubice",
-   "zapasy": 24,
+   "zapasy": 25,
    "goly": 8,
    "asistence": 15,
    "body": 23,
-   "plus_minus": "6"
+   "plus_minus": "5"
   },
   {
    "poradi": 8,
@@ -90,7 +90,7 @@
    "poradi": 9,
    "hrac": "Jiří Smejkal",
    "klub": "Pardubice",
-   "zapasy": 24,
+   "zapasy": 25,
    "goly": 13,
    "asistence": 9,
    "body": 22,
@@ -98,36 +98,46 @@
   },
   {
    "poradi": 10,
-   "hrac": "Niko Ojamäki",
-   "klub": "Kladno",
-   "zapasy": 22,
-   "goly": 11,
-   "asistence": 10,
+   "hrac": "Nick Olesen",
+   "klub": "České Budějovice",
+   "zapasy": 23,
+   "goly": 13,
+   "asistence": 8,
    "body": 21,
-   "plus_minus": "10"
+   "plus_minus": "2"
   },
   {
    "poradi": 11,
-   "hrac": "Daniel Audette",
+   "hrac": "Niko Ojamäki",
    "klub": "Kladno",
-   "zapasy": 24,
-   "goly": 5,
-   "asistence": 16,
+   "zapasy": 23,
+   "goly": 11,
+   "asistence": 10,
    "body": 21,
-   "plus_minus": "8"
+   "plus_minus": "9"
   },
   {
    "poradi": 12,
-   "hrac": "Nick Olesen",
-   "klub": "České Budějovice",
-   "zapasy": 22,
-   "goly": 13,
-   "asistence": 7,
-   "body": 20,
-   "plus_minus": "1"
+   "hrac": "Daniel Audette",
+   "klub": "Kladno",
+   "zapasy": 25,
+   "goly": 5,
+   "asistence": 16,
+   "body": 21,
+   "plus_minus": "7"
   },
   {
    "poradi": 13,
+   "hrac": "Nicholas Jones",
+   "klub": "Karlovy Vary",
+   "zapasy": 19,
+   "goly": 7,
+   "asistence": 13,
+   "body": 20,
+   "plus_minus": "2"
+  },
+  {
+   "poradi": 14,
    "hrac": "Daniel Voženílek",
    "klub": "Třinec",
    "zapasy": 25,
@@ -137,24 +147,14 @@
    "plus_minus": "3"
   },
   {
-   "poradi": 14,
+   "poradi": 15,
    "hrac": "Martin Faško-Rudáš",
    "klub": "Liberec",
-   "zapasy": 23,
+   "zapasy": 24,
    "goly": 8,
    "asistence": 11,
    "body": 19,
    "plus_minus": "8"
-  },
-  {
-   "poradi": 15,
-   "hrac": "Nicholas Jones",
-   "klub": "Karlovy Vary",
-   "zapasy": 18,
-   "goly": 7,
-   "asistence": 12,
-   "body": 19,
-   "plus_minus": "2"
   }
  ]
 }

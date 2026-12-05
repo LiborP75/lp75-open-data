@@ -3,7 +3,7 @@
  "source_url": "https://sazkyweb.cz/nhl-2026-27.html",
  "title": "Češi a Slováci v NHL 2026/27",
  "license": "CC BY 4.0 — uveďte zdroj SazkyWeb.cz s odkazem",
- "updated": "2026-12-04T06:46:00+01:00",
+ "updated": "2026-12-05T06:46:00+01:00",
  "poznamka": "Soupisky po škrtech před startem (ČTK, NHL); statistiky sčítané z denních přehledů SazkyWeb.",
  "hraci": [
   {
@@ -52,10 +52,10 @@
    "pozice": "útočník",
    "nhl_id": 8483468,
    "sezona_2026_27": {
-    "zapasy": 19,
+    "zapasy": 20,
     "goly": 6,
-    "asistence": 4,
-    "body": 10
+    "asistence": 5,
+    "body": 11
    }
   },
   {
@@ -65,7 +65,7 @@
    "pozice": "útočník",
    "nhl_id": 8483609,
    "sezona_2026_27": {
-    "zapasy": 28,
+    "zapasy": 29,
     "goly": 4,
     "asistence": 6,
     "body": 10
@@ -104,7 +104,7 @@
    "pozice": "obránce",
    "nhl_id": 8475462,
    "sezona_2026_27": {
-    "zapasy": 19,
+    "zapasy": 20,
     "goly": 0,
     "asistence": 1,
     "body": 1
@@ -143,7 +143,7 @@
    "pozice": "útočník",
    "nhl_id": 8476292,
    "sezona_2026_27": {
-    "zapasy": 26,
+    "zapasy": 27,
     "goly": 4,
     "asistence": 3,
     "body": 7
@@ -156,7 +156,7 @@
    "pozice": "útočník",
    "nhl_id": 8482877,
    "sezona_2026_27": {
-    "zapasy": 19,
+    "zapasy": 20,
     "goly": 2,
     "asistence": 1,
     "body": 3
@@ -247,7 +247,7 @@
    "pozice": "útočník",
    "nhl_id": 8476881,
    "sezona_2026_27": {
-    "zapasy": 27,
+    "zapasy": 28,
     "goly": 11,
     "asistence": 11,
     "body": 22
@@ -273,7 +273,7 @@
    "pozice": "útočník",
    "nhl_id": 8481028,
    "sezona_2026_27": {
-    "zapasy": 25,
+    "zapasy": 26,
     "goly": 4,
     "asistence": 6,
     "body": 10
@@ -286,7 +286,7 @@
    "pozice": "obránce",
    "nhl_id": 8483495,
    "sezona_2026_27": {
-    "zapasy": 28,
+    "zapasy": 29,
     "goly": 2,
     "asistence": 12,
     "body": 14
@@ -346,7 +346,7 @@
    "pozice": "obránce",
    "nhl_id": 8480796,
    "sezona_2026_27": {
-    "zapasy": 25,
+    "zapasy": 26,
     "goly": 0,
     "asistence": 6,
     "body": 6

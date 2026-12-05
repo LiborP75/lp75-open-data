@@ -3,161 +3,161 @@
  "source_url": "https://sazkyweb.cz/extraliga-2026-27.html",
  "title": "Tipsport extraliga 2026/27 — tabulka",
  "license": "CC BY 4.0 — uveďte zdroj SazkyWeb.cz s odkazem",
- "updated": "2026-12-04T06:46:00+01:00",
+ "updated": "2026-12-05T06:46:00+01:00",
  "tabulka": [
   {
    "poradi": 1,
    "tym": "Pardubice",
-   "zapasy": 24,
+   "zapasy": 25,
    "vyhry": 17,
-   "vyhry_prodl": 1,
+   "vyhry_prodl": 2,
    "prohry_prodl": 1,
    "prohry": 5,
-   "skore": "93:55",
-   "body": 54
+   "skore": "97:58",
+   "body": 56
   },
   {
    "poradi": 2,
    "tym": "Třinec",
-   "zapasy": 24,
+   "zapasy": 25,
    "vyhry": 16,
    "vyhry_prodl": 2,
    "prohry_prodl": 1,
-   "prohry": 5,
-   "skore": "89:60",
+   "prohry": 6,
+   "skore": "92:64",
    "body": 53
   },
   {
    "poradi": 3,
    "tym": "Kladno",
-   "zapasy": 24,
+   "zapasy": 25,
    "vyhry": 11,
    "vyhry_prodl": 4,
    "prohry_prodl": 4,
-   "prohry": 5,
-   "skore": "72:65",
+   "prohry": 6,
+   "skore": "73:67",
    "body": 45
   },
   {
    "poradi": 4,
    "tym": "Plzeň",
-   "zapasy": 24,
+   "zapasy": 25,
    "vyhry": 7,
-   "vyhry_prodl": 9,
+   "vyhry_prodl": 10,
    "prohry_prodl": 1,
    "prohry": 7,
-   "skore": "62:55",
-   "body": 40
+   "skore": "65:57",
+   "body": 42
   },
   {
    "poradi": 5,
    "tym": "České Budějovice",
-   "zapasy": 23,
-   "vyhry": 12,
+   "zapasy": 24,
+   "vyhry": 13,
    "vyhry_prodl": 0,
    "prohry_prodl": 2,
    "prohry": 9,
-   "skore": "64:62",
-   "body": 38
+   "skore": "66:63",
+   "body": 41
   },
   {
    "poradi": 6,
    "tym": "Hradec Králové",
-   "zapasy": 24,
+   "zapasy": 25,
    "vyhry": 10,
-   "vyhry_prodl": 2,
+   "vyhry_prodl": 3,
    "prohry_prodl": 3,
    "prohry": 9,
-   "skore": "64:58",
-   "body": 37
+   "skore": "66:59",
+   "body": 39
   },
   {
    "poradi": 7,
    "tym": "Liberec",
-   "zapasy": 22,
-   "vyhry": 9,
+   "zapasy": 24,
+   "vyhry": 10,
    "vyhry_prodl": 1,
-   "prohry_prodl": 4,
+   "prohry_prodl": 5,
    "prohry": 8,
-   "skore": "64:60",
-   "body": 33
+   "skore": "72:66",
+   "body": 37
   },
   {
    "poradi": 8,
    "tym": "Sparta Praha",
-   "zapasy": 24,
-   "vyhry": 9,
+   "zapasy": 25,
+   "vyhry": 10,
    "vyhry_prodl": 1,
    "prohry_prodl": 4,
    "prohry": 10,
-   "skore": "60:60",
-   "body": 33
+   "skore": "64:63",
+   "body": 36
   },
   {
    "poradi": 9,
    "tym": "Karlovy Vary",
-   "zapasy": 23,
-   "vyhry": 9,
+   "zapasy": 24,
+   "vyhry": 10,
    "vyhry_prodl": 2,
    "prohry_prodl": 1,
    "prohry": 11,
-   "skore": "49:50",
-   "body": 32
+   "skore": "53:51",
+   "body": 35
   },
   {
    "poradi": 10,
    "tym": "Kometa Brno",
-   "zapasy": 23,
+   "zapasy": 24,
    "vyhry": 7,
-   "vyhry_prodl": 3,
+   "vyhry_prodl": 4,
    "prohry_prodl": 3,
    "prohry": 10,
-   "skore": "56:63",
-   "body": 30
+   "skore": "59:65",
+   "body": 32
   },
   {
    "poradi": 11,
    "tym": "Litvínov",
-   "zapasy": 24,
+   "zapasy": 25,
    "vyhry": 7,
    "vyhry_prodl": 3,
    "prohry_prodl": 1,
-   "prohry": 13,
-   "skore": "51:67",
+   "prohry": 14,
+   "skore": "52:71",
    "body": 28
   },
   {
    "poradi": 12,
    "tym": "Mladá Boleslav",
-   "zapasy": 24,
+   "zapasy": 25,
    "vyhry": 7,
    "vyhry_prodl": 2,
-   "prohry_prodl": 2,
+   "prohry_prodl": 3,
    "prohry": 13,
-   "skore": "52:73",
-   "body": 27
+   "skore": "53:75",
+   "body": 28
   },
   {
    "poradi": 13,
    "tym": "Vítkovice",
-   "zapasy": 23,
+   "zapasy": 25,
    "vyhry": 5,
    "vyhry_prodl": 3,
-   "prohry_prodl": 2,
-   "prohry": 13,
-   "skore": "50:72",
-   "body": 23
+   "prohry_prodl": 3,
+   "prohry": 14,
+   "skore": "55:81",
+   "body": 24
   },
   {
    "poradi": 14,
    "tym": "Olomouc",
-   "zapasy": 24,
+   "zapasy": 25,
    "vyhry": 5,
    "vyhry_prodl": 1,
-   "prohry_prodl": 5,
+   "prohry_prodl": 6,
    "prohry": 13,
-   "skore": "47:73",
-   "body": 22
+   "skore": "50:77",
+   "body": 23
   }
  ]
 }
