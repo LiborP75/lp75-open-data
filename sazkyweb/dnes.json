@@ -1,642 +1,370 @@
 {
  "source": "SazkyWeb.cz",
  "source_url": "https://sazkyweb.cz/tipsport-kurzy-dnes.html",
- "title": "Dnes hrají — program 2026-12-05",
+ "title": "Dnes hrají — program 2026-12-06",
  "license": "CC BY 4.0 — uveďte zdroj SazkyWeb.cz s odkazem",
- "updated": "2026-12-05T06:46:00+01:00",
- "datum": "2026-12-05",
+ "updated": "2026-12-06T06:46:00+01:00",
+ "datum": "2026-12-06",
  "zapasy": [
   {
-   "cas": "13:30",
-   "soutez": "Premier League",
-   "domaci": "Chelsea",
-   "hoste": "Liverpool",
+   "cas": "12:15",
+   "soutez": "Ekstraklasa",
+   "domaci": "Radomiak Radom",
+   "hoste": "Czestochowa",
    "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/premier-league.html"
+   "stranka": "https://sazkyweb.cz/ekstraklasa.html"
+  },
+  {
+   "cas": "12:30",
+   "soutez": "Serie A",
+   "domaci": "FC Genoa",
+   "hoste": "FC Torino",
+   "tv_tipsport": true,
+   "stranka": "https://sazkyweb.cz/serie-a.html"
+  },
+  {
+   "cas": "13:00",
+   "soutez": "Chance Liga",
+   "domaci": "Bohemians 1905",
+   "hoste": "Zlín",
+   "tv_tipsport": false,
+   "stranka": "https://sazkyweb.cz/chance-liga/prehled.html"
   },
   {
    "cas": "14:00",
    "soutez": "La Liga",
-   "domaci": "Racing Santander",
-   "hoste": "Deportivo A Coruna",
+   "domaci": "Osasuna",
+   "hoste": "Elche",
    "tv_tipsport": true,
    "stranka": "https://sazkyweb.cz/la-liga.html"
   },
   {
-   "cas": "14:00",
-   "soutez": "Maxa liga",
-   "domaci": "Chomutov",
-   "hoste": "Slavia Praha",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/maxa-liga-2026-27.html"
-  },
-  {
    "cas": "14:45",
    "soutez": "Ekstraklasa",
-   "domaci": "Cracovia Kraków",
-   "hoste": "Widzew Lódž",
+   "domaci": "Szczecin",
+   "hoste": "Zabrze",
    "tv_tipsport": true,
    "stranka": "https://sazkyweb.cz/ekstraklasa.html"
   },
   {
    "cas": "15:00",
    "soutez": "Chance Liga",
-   "domaci": "Slovan Liberec",
-   "hoste": "Zbrojovka Brno",
+   "domaci": "Viktoria Plzeň",
+   "hoste": "Teplice",
    "tv_tipsport": false,
    "stranka": "https://sazkyweb.cz/chance-liga/prehled.html"
   },
   {
    "cas": "15:00",
-   "soutez": "Chance Liga",
-   "domaci": "Sigma Olomouc",
-   "hoste": "Artis Brno",
-   "tv_tipsport": false,
-   "stranka": "https://sazkyweb.cz/chance-liga/prehled.html"
-  },
-  {
-   "cas": "15:00",
-   "soutez": "Chance Liga",
-   "domaci": "Slovácko",
-   "hoste": "Jablonec",
-   "tv_tipsport": false,
-   "stranka": "https://sazkyweb.cz/chance-liga/prehled.html"
+   "soutez": "Ligue 1",
+   "domaci": "Troyes",
+   "hoste": "Lyon",
+   "tv_tipsport": true,
+   "stranka": "https://sazkyweb.cz/ligue-1.html"
   },
   {
    "cas": "15:00",
    "soutez": "Maxa liga",
-   "domaci": "Frýdek Místek",
-   "hoste": "Zlín",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/maxa-liga-2026-27.html"
-  },
-  {
-   "cas": "15:00",
-   "soutez": "Serie A",
-   "domaci": "Monza",
-   "hoste": "Como",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/serie-a.html"
-  },
-  {
-   "cas": "15:30",
-   "soutez": "Bundesliga",
-   "domaci": "Augsburg",
-   "hoste": "1. FC Köln",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/bundesliga.html"
-  },
-  {
-   "cas": "15:30",
-   "soutez": "Bundesliga",
-   "domaci": "Leverkusen",
-   "hoste": "Mönchengladbach",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/bundesliga.html"
-  },
-  {
-   "cas": "15:30",
-   "soutez": "Bundesliga",
-   "domaci": "Freiburg",
-   "hoste": "Hoffenheim",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/bundesliga.html"
-  },
-  {
-   "cas": "15:30",
-   "soutez": "Bundesliga",
-   "domaci": "RB Leipzig",
-   "hoste": "Mainz",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/bundesliga.html"
-  },
-  {
-   "cas": "15:30",
-   "soutez": "Bundesliga",
-   "domaci": "Union Berlin",
-   "hoste": "Hamburg",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/bundesliga.html"
-  },
-  {
-   "cas": "15:30",
-   "soutez": "nikeliga",
-   "domaci": "Komárno",
-   "hoste": "Banská Bystrica",
-   "tv_tipsport": false,
-   "stranka": null
-  },
-  {
-   "cas": "15:30",
-   "soutez": "nikeliga",
-   "domaci": "Michalovce",
-   "hoste": "Slovan Bratislava",
-   "tv_tipsport": false,
-   "stranka": null
-  },
-  {
-   "cas": "15:30",
-   "soutez": "nikeliga",
-   "domaci": "Ružomberok",
-   "hoste": "Trenčín",
-   "tv_tipsport": false,
-   "stranka": null
-  },
-  {
-   "cas": "16:00",
-   "soutez": "Maxa liga",
-   "domaci": "Kolín",
-   "hoste": "Litoměřice",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/maxa-liga-2026-27.html"
-  },
-  {
-   "cas": "16:00",
-   "soutez": "Maxa liga",
-   "domaci": "Přerov",
-   "hoste": "Havířov",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/maxa-liga-2026-27.html"
-  },
-  {
-   "cas": "16:00",
-   "soutez": "Premier League",
-   "domaci": "Aston Villa",
-   "hoste": "Crystal Palace",
-   "tv_tipsport": false,
-   "stranka": "https://sazkyweb.cz/premier-league.html"
-  },
-  {
-   "cas": "16:00",
-   "soutez": "Premier League",
-   "domaci": "Bournemouth",
-   "hoste": "Hull",
-   "tv_tipsport": false,
-   "stranka": "https://sazkyweb.cz/premier-league.html"
-  },
-  {
-   "cas": "16:00",
-   "soutez": "Premier League",
-   "domaci": "Leeds",
-   "hoste": "Ipswich",
-   "tv_tipsport": false,
-   "stranka": "https://sazkyweb.cz/premier-league.html"
-  },
-  {
-   "cas": "16:00",
-   "soutez": "Premier League",
-   "domaci": "Manchester United",
-   "hoste": "Coventry",
-   "tv_tipsport": false,
-   "stranka": "https://sazkyweb.cz/premier-league.html"
-  },
-  {
-   "cas": "16:00",
-   "soutez": "UFC",
-   "domaci": "Bryczek Robert",
-   "hoste": "Daniyalbekov Anvarbek",
-   "tv_tipsport": true,
-   "stranka": null
-  },
-  {
-   "cas": "16:15",
-   "soutez": "La Liga",
-   "domaci": "Rayo Vallecano",
-   "hoste": "Levante",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/la-liga.html"
-  },
-  {
-   "cas": "16:25",
-   "soutez": "UFC",
-   "domaci": "Park Jun Yong",
-   "hoste": "Silva Tulio Marco",
-   "tv_tipsport": true,
-   "stranka": null
-  },
-  {
-   "cas": "16:30",
-   "soutez": "hazena-me-zeny",
-   "domaci": "Španělsko Ž",
-   "hoste": "Řecko Ž",
-   "tv_tipsport": true,
-   "stranka": null
-  },
-  {
-   "cas": "16:50",
-   "soutez": "UFC",
-   "domaci": "Osmanli Mahammadali",
-   "hoste": "Andrusca Pavel",
-   "tv_tipsport": true,
-   "stranka": null
-  },
-  {
-   "cas": "17:00",
-   "soutez": "Maxa liga",
-   "domaci": "Pardubice B",
-   "hoste": "Sokolov",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/maxa-liga-2026-27.html"
-  },
-  {
-   "cas": "17:00",
-   "soutez": "Maxa liga",
-   "domaci": "Tábor",
+   "domaci": "Slavia Praha",
    "hoste": "Jihlava",
    "tv_tipsport": true,
    "stranka": "https://sazkyweb.cz/maxa-liga-2026-27.html"
   },
   {
-   "cas": "17:00",
+   "cas": "15:00",
    "soutez": "Maxa liga",
-   "domaci": "Vsetín",
-   "hoste": "Třebíč",
+   "domaci": "Třebíč",
+   "hoste": "Frýdek Místek",
    "tv_tipsport": true,
    "stranka": "https://sazkyweb.cz/maxa-liga-2026-27.html"
   },
   {
-   "cas": "17:15",
-   "soutez": "Ligue 1",
-   "domaci": "Lille",
-   "hoste": "Auxerre",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/ligue-1.html"
+   "cas": "15:00",
+   "soutez": "Premier League",
+   "domaci": "Everton",
+   "hoste": "Fulham",
+   "tv_tipsport": false,
+   "stranka": "https://sazkyweb.cz/premier-league.html"
   },
   {
-   "cas": "17:15",
-   "soutez": "UFC",
-   "domaci": "Filho Jafel",
-   "hoste": "Silva Bruno",
+   "cas": "15:00",
+   "soutez": "Premier League",
+   "domaci": "Newcastle",
+   "hoste": "Sunderland",
+   "tv_tipsport": false,
+   "stranka": "https://sazkyweb.cz/premier-league.html"
+  },
+  {
+   "cas": "15:00",
+   "soutez": "Serie A",
+   "domaci": "Lazio Roma",
+   "hoste": "Atalanta Bergamo",
+   "tv_tipsport": true,
+   "stranka": "https://sazkyweb.cz/serie-a.html"
+  },
+  {
+   "cas": "15:00",
+   "soutez": "Tipsport extraliga",
+   "domaci": "Pardubice",
+   "hoste": "Kladno",
+   "tv_tipsport": true,
+   "stranka": "https://sazkyweb.cz/extraliga-2026-27.html"
+  },
+  {
+   "cas": "15:30",
+   "soutez": "Bundesliga",
+   "domaci": "Schalke",
+   "hoste": "Dortmund",
+   "tv_tipsport": true,
+   "stranka": "https://sazkyweb.cz/bundesliga.html"
+  },
+  {
+   "cas": "15:30",
+   "soutez": "hazena-me-zeny",
+   "domaci": "Švédsko Ž",
+   "hoste": "Slovensko Ž",
    "tv_tipsport": true,
    "stranka": null
   },
   {
+   "cas": "15:30",
+   "soutez": "nikeliga",
+   "domaci": "Dunajská Streda",
+   "hoste": "Skalica",
+   "tv_tipsport": false,
+   "stranka": null
+  },
+  {
+   "cas": "16:00",
+   "soutez": "Maxa liga",
+   "domaci": "Zlín",
+   "hoste": "Přerov",
+   "tv_tipsport": true,
+   "stranka": "https://sazkyweb.cz/maxa-liga-2026-27.html"
+  },
+  {
+   "cas": "16:00",
+   "soutez": "Tipsport extraliga",
+   "domaci": "Mladá Boleslav",
+   "hoste": "Olomouc",
+   "tv_tipsport": true,
+   "stranka": "https://sazkyweb.cz/extraliga-2026-27.html"
+  },
+  {
+   "cas": "16:00",
+   "soutez": "Tipsport extraliga",
+   "domaci": "Karlovy Vary",
+   "hoste": "Hradec Králové",
+   "tv_tipsport": true,
+   "stranka": "https://sazkyweb.cz/extraliga-2026-27.html"
+  },
+  {
+   "cas": "16:00",
+   "soutez": "Tipsport extraliga",
+   "domaci": "České Budějovice",
+   "hoste": "Třinec",
+   "tv_tipsport": true,
+   "stranka": "https://sazkyweb.cz/extraliga-2026-27.html"
+  },
+  {
+   "cas": "16:00",
+   "soutez": "Tipsport extraliga",
+   "domaci": "Sparta Praha",
+   "hoste": "Liberec",
+   "tv_tipsport": true,
+   "stranka": "https://sazkyweb.cz/extraliga-2026-27.html"
+  },
+  {
+   "cas": "16:15",
+   "soutez": "La Liga",
+   "domaci": "Bilbao",
+   "hoste": "Real Madrid",
+   "tv_tipsport": true,
+   "stranka": "https://sazkyweb.cz/la-liga.html"
+  },
+  {
+   "cas": "17:00",
+   "soutez": "Maxa liga",
+   "domaci": "Havířov",
+   "hoste": "Vsetín",
+   "tv_tipsport": true,
+   "stranka": "https://sazkyweb.cz/maxa-liga-2026-27.html"
+  },
+  {
+   "cas": "17:00",
+   "soutez": "Maxa liga",
+   "domaci": "Litoměřice",
+   "hoste": "Tábor",
+   "tv_tipsport": true,
+   "stranka": "https://sazkyweb.cz/maxa-liga-2026-27.html"
+  },
+  {
+   "cas": "17:00",
+   "soutez": "Maxa liga",
+   "domaci": "Pardubice B",
+   "hoste": "Chomutov",
+   "tv_tipsport": true,
+   "stranka": "https://sazkyweb.cz/maxa-liga-2026-27.html"
+  },
+  {
+   "cas": "17:00",
+   "soutez": "Tipsport extraliga",
+   "domaci": "Kometa Brno",
+   "hoste": "Vítkovice",
+   "tv_tipsport": true,
+   "stranka": "https://sazkyweb.cz/extraliga-2026-27.html"
+  },
+  {
+   "cas": "17:15",
+   "soutez": "Ligue 1",
+   "domaci": "Rennes",
+   "hoste": "Brest",
+   "tv_tipsport": true,
+   "stranka": "https://sazkyweb.cz/ligue-1.html"
+  },
+  {
+   "cas": "17:30",
+   "soutez": "Bundesliga",
+   "domaci": "Elversberg",
+   "hoste": "Stuttgart",
+   "tv_tipsport": true,
+   "stranka": "https://sazkyweb.cz/bundesliga.html"
+  },
+  {
    "cas": "17:30",
    "soutez": "Ekstraklasa",
-   "domaci": "Motor Lublin",
-   "hoste": "Lech Poznaň",
+   "domaci": "Piast Gliwice",
+   "hoste": "Bialystok",
    "tv_tipsport": true,
    "stranka": "https://sazkyweb.cz/ekstraklasa.html"
   },
   {
    "cas": "17:30",
-   "soutez": "hazena-me-zeny",
-   "domaci": "Černá Hora Ž",
-   "hoste": "Island Ž",
+   "soutez": "Premier League",
+   "domaci": "Tottenham",
+   "hoste": "Arsenal",
    "tv_tipsport": true,
-   "stranka": null
+   "stranka": "https://sazkyweb.cz/premier-league.html"
   },
   {
-   "cas": "17:40",
-   "soutez": "UFC",
-   "domaci": "Duclos Matthieu",
-   "hoste": "Rodrigues Modestino",
+   "cas": "17:30",
+   "soutez": "Tipsport extraliga",
+   "domaci": "Plzeň",
+   "hoste": "Litvínov",
+   "tv_tipsport": true,
+   "stranka": "https://sazkyweb.cz/extraliga-2026-27.html"
+  },
+  {
+   "cas": "17:30",
+   "soutez": "hazena-me-zeny",
+   "domaci": "Rumunsko Ž",
+   "hoste": "Severní Makedonie Ž",
    "tv_tipsport": true,
    "stranka": null
   },
   {
    "cas": "18:00",
    "soutez": "Chance Liga",
-   "domaci": "Sparta Praha",
-   "hoste": "Mladá Boleslav",
+   "domaci": "Baník Ostrava",
+   "hoste": "Hradec Králové",
    "tv_tipsport": false,
    "stranka": "https://sazkyweb.cz/chance-liga/prehled.html"
   },
   {
    "cas": "18:00",
    "soutez": "Serie A",
-   "domaci": "Frosinone",
-   "hoste": "Inter Milano",
+   "domaci": "Juventus Torino",
+   "hoste": "Udinese",
    "tv_tipsport": true,
    "stranka": "https://sazkyweb.cz/serie-a.html"
   },
   {
    "cas": "18:00",
    "soutez": "hazena-me-zeny",
-   "domaci": "Francie Ž",
-   "hoste": "Polsko Ž",
+   "domaci": "Česko Ž",
+   "hoste": "Chorvatsko Ž",
+   "tv_tipsport": true,
+   "stranka": null
+  },
+  {
+   "cas": "18:00",
+   "soutez": "hazena-me-zeny",
+   "domaci": "Německo Ž",
+   "hoste": "Srbsko Ž",
    "tv_tipsport": true,
    "stranka": null
   },
   {
    "cas": "18:00",
    "soutez": "nikeliga",
-   "domaci": "Žilina",
-   "hoste": "Trnava",
+   "domaci": "FC Košice",
+   "hoste": "Podbrezová",
    "tv_tipsport": false,
    "stranka": null
-  },
-  {
-   "cas": "18:05",
-   "soutez": "UFC",
-   "domaci": "Rebecki Mateusz",
-   "hoste": "Brener Elves",
-   "tv_tipsport": true,
-   "stranka": null
-  },
-  {
-   "cas": "18:30",
-   "soutez": "Bundesliga",
-   "domaci": "Frankfurt",
-   "hoste": "Bremen",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/bundesliga.html"
   },
   {
    "cas": "18:30",
    "soutez": "La Liga",
-   "domaci": "Villarreal",
-   "hoste": "Real Sociedad",
+   "domaci": "Getafe",
+   "hoste": "Valencia",
    "tv_tipsport": true,
    "stranka": "https://sazkyweb.cz/la-liga.html"
   },
   {
-   "cas": "18:30",
-   "soutez": "Oktagon",
-   "domaci": "Eter Mohammed",
-   "hoste": "Holeček Tomáš",
-   "tv_tipsport": true,
-   "stranka": null
-  },
-  {
-   "cas": "18:30",
-   "soutez": "Premier League",
-   "domaci": "Nottingham",
-   "hoste": "Brighton",
-   "tv_tipsport": false,
-   "stranka": "https://sazkyweb.cz/premier-league.html"
-  },
-  {
-   "cas": "18:30",
-   "soutez": "UFC",
-   "domaci": "Hussein Abdul",
-   "hoste": "Sosa Hecher",
-   "tv_tipsport": true,
-   "stranka": null
-  },
-  {
-   "cas": "18:55",
-   "soutez": "Oktagon",
-   "domaci": "Uzun Harun",
-   "hoste": "Stefanovic Aleksandar",
-   "tv_tipsport": true,
-   "stranka": null
-  },
-  {
-   "cas": "18:55",
-   "soutez": "UFC",
-   "domaci": "Satybaldiev Uran",
-   "hoste": "Gnizditskiy Ivan",
-   "tv_tipsport": true,
-   "stranka": null
-  },
-  {
-   "cas": "19:00",
-   "soutez": "UFC",
-   "domaci": "Cutelaba Ion",
-   "hoste": "Tuchalov Magomed",
-   "tv_tipsport": true,
-   "stranka": null
-  },
-  {
-   "cas": "19:00",
-   "soutez": "hazena-me-zeny",
-   "domaci": "Dánsko Ž",
-   "hoste": "Turecko Ž",
-   "tv_tipsport": true,
-   "stranka": null
-  },
-  {
-   "cas": "19:07",
-   "soutez": "NHL",
-   "domaci": "Boston Bruins",
-   "hoste": "Detroit Red Wings",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/nhl-2026-27.html"
-  },
-  {
-   "cas": "19:07",
-   "soutez": "NHL",
-   "domaci": "Montreal Canadiens",
-   "hoste": "Florida Panthers",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/nhl-2026-27.html"
-  },
-  {
-   "cas": "19:20",
-   "soutez": "Oktagon",
-   "domaci": "Mousa Ahmad Chikh",
-   "hoste": "Elmehdi Zinedine",
-   "tv_tipsport": true,
-   "stranka": null
-  },
-  {
-   "cas": "19:35",
-   "soutez": "UFC",
-   "domaci": "Santos Mairon",
-   "hoste": "Abdullaev Akbar",
-   "tv_tipsport": true,
-   "stranka": null
-  },
-  {
-   "cas": "19:45",
-   "soutez": "Oktagon",
-   "domaci": "Emir-Can Al",
-   "hoste": "Havran Adam",
-   "tv_tipsport": true,
-   "stranka": null
-  },
-  {
    "cas": "20:00",
    "soutez": "hazena-me-zeny",
-   "domaci": "Maďarsko Ž",
-   "hoste": "Slovinsko Ž",
-   "tv_tipsport": true,
-   "stranka": null
-  },
-  {
-   "cas": "20:07",
-   "soutez": "NHL",
-   "domaci": "Nashville Predators",
-   "hoste": "Columbus Blue Jackets",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/nhl-2026-27.html"
-  },
-  {
-   "cas": "20:10",
-   "soutez": "UFC",
-   "domaci": "Chokheli Levan",
-   "hoste": "Dulatov Islam",
-   "tv_tipsport": true,
-   "stranka": null
-  },
-  {
-   "cas": "20:15",
-   "soutez": "Ekstraklasa",
-   "domaci": "GKS Katowice",
-   "hoste": "Legia Warszawa",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/ekstraklasa.html"
-  },
-  {
-   "cas": "20:15",
-   "soutez": "Oktagon",
-   "domaci": "Tüysüz Murat",
-   "hoste": "Stanovský Jan",
+   "domaci": "Norsko Ž",
+   "hoste": "Švýcarsko Ž",
    "tv_tipsport": true,
    "stranka": null
   },
   {
    "cas": "20:30",
    "soutez": "hazena-me-zeny",
-   "domaci": "Faerské ostrovy Ž",
-   "hoste": "Ukrajina Ž",
+   "domaci": "Nizozemsko Ž",
+   "hoste": "Rakousko Ž",
    "tv_tipsport": true,
    "stranka": null
   },
   {
    "cas": "20:45",
    "soutez": "Ligue 1",
-   "domaci": "Lens",
-   "hoste": "Le Havre",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/ligue-1.html"
-  },
-  {
-   "cas": "20:45",
-   "soutez": "Ligue 1",
-   "domaci": "Monaco",
-   "hoste": "Angers",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/ligue-1.html"
-  },
-  {
-   "cas": "20:45",
-   "soutez": "Ligue 1",
-   "domaci": "Paris FC",
-   "hoste": "Le Mans",
-   "tv_tipsport": true,
-   "stranka": "https://sazkyweb.cz/ligue-1.html"
-  },
-  {
-   "cas": "20:45",
-   "soutez": "Ligue 1",
-   "domaci": "Strasbourg",
-   "hoste": "Lorient",
+   "domaci": "Marseille",
+   "hoste": "Nice",
    "tv_tipsport": true,
    "stranka": "https://sazkyweb.cz/ligue-1.html"
   },
   {
    "cas": "20:45",
    "soutez": "Serie A",
-   "domaci": "Napoli",
-   "hoste": "Lecce",
+   "domaci": "AC Milan",
+   "hoste": "Parma",
    "tv_tipsport": true,
    "stranka": "https://sazkyweb.cz/serie-a.html"
   },
   {
-   "cas": "20:45",
-   "soutez": "UFC",
-   "domaci": "Riley Luke",
-   "hoste": "Santos Gabriel",
-   "tv_tipsport": true,
-   "stranka": null
-  },
-  {
-   "cas": "20:50",
-   "soutez": "Oktagon",
-   "domaci": "Tagner Iwan",
-   "hoste": "Blazejewski Jahn",
-   "tv_tipsport": false,
-   "stranka": null
-  },
-  {
    "cas": "21:00",
    "soutez": "La Liga",
-   "domaci": "FC Barcelona",
-   "hoste": "Celta Vigo",
+   "domaci": "Atlético Madrid",
+   "hoste": "Real Betis",
    "tv_tipsport": true,
    "stranka": "https://sazkyweb.cz/la-liga.html"
-  },
-  {
-   "cas": "21:00",
-   "soutez": "Premier League",
-   "domaci": "Brentford",
-   "hoste": "Manchester City",
-   "tv_tipsport": false,
-   "stranka": "https://sazkyweb.cz/premier-league.html"
   },
   {
    "cas": "21:07",
    "soutez": "NHL",
    "domaci": "Pittsburgh Penguins",
-   "hoste": "New Jersey Devils",
+   "hoste": "San Jose Sharks",
    "tv_tipsport": true,
    "stranka": "https://sazkyweb.cz/nhl-2026-27.html"
   },
   {
-   "cas": "21:20",
-   "soutez": "UFC",
-   "domaci": "Garry Ian",
-   "hoste": "Amosov Yaroslav",
-   "tv_tipsport": true,
-   "stranka": null
-  },
-  {
-   "cas": "21:25",
-   "soutez": "Oktagon",
-   "domaci": "Peňáz Matěj",
-   "hoste": "Figueroa Jonathan",
-   "tv_tipsport": true,
-   "stranka": null
-  },
-  {
-   "cas": "21:37",
+   "cas": "23:07",
    "soutez": "NHL",
-   "domaci": "Calgary Flames",
-   "hoste": "Washington Capitals",
+   "domaci": "St.Louis Blues",
+   "hoste": "Nashville Predators",
    "tv_tipsport": true,
    "stranka": "https://sazkyweb.cz/nhl-2026-27.html"
-  },
-  {
-   "cas": "22:00",
-   "soutez": "Oktagon",
-   "domaci": "Gunduz Ali",
-   "hoste": "Sultani Abdullah",
-   "tv_tipsport": true,
-   "stranka": null
-  },
-  {
-   "cas": "22:05",
-   "soutez": "UFC",
-   "domaci": "Adesanya Israel",
-   "hoste": "Kopylov Roman",
-   "tv_tipsport": true,
-   "stranka": null
-  },
-  {
-   "cas": "22:35",
-   "soutez": "Oktagon",
-   "domaci": "Zenuni Altin",
-   "hoste": "Cigánik Tomáš",
-   "tv_tipsport": true,
-   "stranka": null
-  },
-  {
-   "cas": "23:10",
-   "soutez": "Oktagon",
-   "domaci": "Vespaziani Patrick",
-   "hoste": "Wagner Nicolaj",
-   "tv_tipsport": true,
-   "stranka": null
-  },
-  {
-   "cas": "23:45",
-   "soutez": "Oktagon",
-   "domaci": "Taha Khalid",
-   "hoste": "Saldanha Pedro Joao",
-   "tv_tipsport": true,
-   "stranka": null
   }
  ]
 }
