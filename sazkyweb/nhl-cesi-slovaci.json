@@ -3,7 +3,7 @@
  "source_url": "https://sazkyweb.cz/nhl-2026-27.html",
  "title": "Češi a Slováci v NHL 2026/27",
  "license": "CC BY 4.0 — uveďte zdroj SazkyWeb.cz s odkazem",
- "updated": "2026-12-06T06:46:00+01:00",
+ "updated": "2026-12-07T06:48:00+01:00",
  "poznamka": "Soupisky po škrtech před startem (ČTK, NHL); statistiky sčítané z denních přehledů SazkyWeb.",
  "hraci": [
   {
@@ -26,10 +26,10 @@
    "pozice": "útočník",
    "nhl_id": 8477956,
    "sezona_2026_27": {
-    "zapasy": 25,
+    "zapasy": 26,
     "goly": 11,
-    "asistence": 21,
-    "body": 32
+    "asistence": 22,
+    "body": 33
    }
   },
   {
@@ -39,7 +39,7 @@
    "pozice": "útočník",
    "nhl_id": 8478401,
    "sezona_2026_27": {
-    "zapasy": 26,
+    "zapasy": 27,
     "goly": 7,
     "asistence": 13,
     "body": 20
@@ -65,7 +65,7 @@
    "pozice": "útočník",
    "nhl_id": 8483609,
    "sezona_2026_27": {
-    "zapasy": 29,
+    "zapasy": 30,
     "goly": 4,
     "asistence": 6,
     "body": 10
@@ -78,10 +78,10 @@
    "pozice": "útočník",
    "nhl_id": 8480039,
    "sezona_2026_27": {
-    "zapasy": 24,
+    "zapasy": 25,
     "goly": 11,
-    "asistence": 18,
-    "body": 29
+    "asistence": 19,
+    "body": 30
    }
   },
   {
@@ -104,7 +104,7 @@
    "pozice": "obránce",
    "nhl_id": 8475462,
    "sezona_2026_27": {
-    "zapasy": 20,
+    "zapasy": 21,
     "goly": 0,
     "asistence": 1,
     "body": 1
@@ -156,10 +156,10 @@
    "pozice": "útočník",
    "nhl_id": 8482877,
    "sezona_2026_27": {
-    "zapasy": 20,
+    "zapasy": 21,
     "goly": 2,
-    "asistence": 1,
-    "body": 3
+    "asistence": 2,
+    "body": 4
    }
   },
   {
@@ -208,9 +208,9 @@
    "pozice": "brankář",
    "nhl_id": 8478872,
    "sezona_2026_27": {
-    "zapasy": 20,
-    "zakroky": 415,
-    "strely_proti": 475,
+    "zapasy": 21,
+    "zakroky": 446,
+    "strely_proti": 510,
     "vyhry": 10
    }
   },
@@ -234,10 +234,10 @@
    "pozice": "obránce",
    "nhl_id": 8479425,
    "sezona_2026_27": {
-    "zapasy": 30,
+    "zapasy": 31,
     "goly": 2,
-    "asistence": 17,
-    "body": 19
+    "asistence": 19,
+    "body": 21
    }
   },
   {
@@ -247,10 +247,10 @@
    "pozice": "útočník",
    "nhl_id": 8476881,
    "sezona_2026_27": {
-    "zapasy": 28,
-    "goly": 11,
+    "zapasy": 29,
+    "goly": 12,
     "asistence": 11,
-    "body": 22
+    "body": 23
    }
   },
   {
@@ -273,10 +273,10 @@
    "pozice": "útočník",
    "nhl_id": 8481028,
    "sezona_2026_27": {
-    "zapasy": 26,
-    "goly": 4,
+    "zapasy": 27,
+    "goly": 5,
     "asistence": 6,
-    "body": 10
+    "body": 11
    }
   },
   {
@@ -286,10 +286,10 @@
    "pozice": "obránce",
    "nhl_id": 8483495,
    "sezona_2026_27": {
-    "zapasy": 29,
+    "zapasy": 30,
     "goly": 2,
-    "asistence": 12,
-    "body": 14
+    "asistence": 13,
+    "body": 15
    }
   },
   {
@@ -299,10 +299,10 @@
    "pozice": "útočník",
    "nhl_id": 8483515,
    "sezona_2026_27": {
-    "zapasy": 29,
+    "zapasy": 30,
     "goly": 4,
-    "asistence": 12,
-    "body": 16
+    "asistence": 13,
+    "body": 17
    }
   },
   {
@@ -346,7 +346,7 @@
    "pozice": "obránce",
    "nhl_id": 8480796,
    "sezona_2026_27": {
-    "zapasy": 26,
+    "zapasy": 27,
     "goly": 0,
     "asistence": 6,
     "body": 6
