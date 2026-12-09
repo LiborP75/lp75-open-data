@@ -3,7 +3,7 @@
  "source_url": "https://sazkyweb.cz/nhl-2026-27.html",
  "title": "Češi a Slováci v NHL 2026/27",
  "license": "CC BY 4.0 — uveďte zdroj SazkyWeb.cz s odkazem",
- "updated": "2026-12-07T06:48:00+01:00",
+ "updated": "2026-12-08T23:06:00+01:00",
  "poznamka": "Soupisky po škrtech před startem (ČTK, NHL); statistiky sčítané z denních přehledů SazkyWeb.",
  "hraci": [
   {
@@ -13,10 +13,10 @@
    "pozice": "brankář",
    "nhl_id": 8480843,
    "sezona_2026_27": {
-    "zapasy": 16,
-    "zakroky": 321,
-    "strely_proti": 376,
-    "vyhry": 4
+    "zapasy": 17,
+    "zakroky": 342,
+    "strely_proti": 400,
+    "vyhry": 5
    }
   },
   {
@@ -52,7 +52,7 @@
    "pozice": "útočník",
    "nhl_id": 8483468,
    "sezona_2026_27": {
-    "zapasy": 21,
+    "zapasy": 22,
     "goly": 6,
     "asistence": 6,
     "body": 12
@@ -78,7 +78,7 @@
    "pozice": "útočník",
    "nhl_id": 8480039,
    "sezona_2026_27": {
-    "zapasy": 25,
+    "zapasy": 26,
     "goly": 11,
     "asistence": 19,
     "body": 30
@@ -130,9 +130,9 @@
    "pozice": "brankář",
    "nhl_id": 8482487,
    "sezona_2026_27": {
-    "zapasy": 11,
-    "zakroky": 239,
-    "strely_proti": 278,
+    "zapasy": 12,
+    "zakroky": 256,
+    "strely_proti": 297,
     "vyhry": 4
    }
   },
@@ -143,7 +143,7 @@
    "pozice": "útočník",
    "nhl_id": 8476292,
    "sezona_2026_27": {
-    "zapasy": 28,
+    "zapasy": 29,
     "goly": 4,
     "asistence": 3,
     "body": 7
@@ -156,7 +156,7 @@
    "pozice": "útočník",
    "nhl_id": 8482877,
    "sezona_2026_27": {
-    "zapasy": 21,
+    "zapasy": 22,
     "goly": 2,
     "asistence": 2,
     "body": 4
@@ -234,10 +234,10 @@
    "pozice": "obránce",
    "nhl_id": 8479425,
    "sezona_2026_27": {
-    "zapasy": 31,
-    "goly": 2,
+    "zapasy": 32,
+    "goly": 3,
     "asistence": 19,
-    "body": 21
+    "body": 22
    }
   },
   {
@@ -299,7 +299,7 @@
    "pozice": "útočník",
    "nhl_id": 8483515,
    "sezona_2026_27": {
-    "zapasy": 30,
+    "zapasy": 31,
     "goly": 4,
     "asistence": 13,
     "body": 17
@@ -346,7 +346,7 @@
    "pozice": "obránce",
    "nhl_id": 8480796,
    "sezona_2026_27": {
-    "zapasy": 27,
+    "zapasy": 28,
     "goly": 0,
     "asistence": 6,
     "body": 6

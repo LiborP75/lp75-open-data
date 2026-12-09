@@ -4,7 +4,7 @@
  "title": "Tipsport extraliga 2026/27 — kanadské bodování",
  "zdroj": "oficiální statistiky hokej.cz",
  "license": "CC BY 4.0 — uveďte zdroj SazkyWeb.cz s odkazem",
- "updated": "2026-12-07T06:48:00+01:00",
+ "updated": "2026-12-08T23:06:00+01:00",
  "bodovani": [
   {
    "poradi": 1,
@@ -108,6 +108,16 @@
   },
   {
    "poradi": 11,
+   "hrac": "Nicholas Jones",
+   "klub": "Karlovy Vary",
+   "zapasy": 20,
+   "goly": 9,
+   "asistence": 13,
+   "body": 22,
+   "plus_minus": "4"
+  },
+  {
+   "poradi": 12,
    "hrac": "Tomáš Hyka",
    "klub": "Mladá Boleslav",
    "zapasy": 26,
@@ -117,7 +127,7 @@
    "plus_minus": "-8"
   },
   {
-   "poradi": 12,
+   "poradi": 13,
    "hrac": "Niko Ojamäki",
    "klub": "Kladno",
    "zapasy": 24,
@@ -127,7 +137,7 @@
    "plus_minus": "7"
   },
   {
-   "poradi": 13,
+   "poradi": 14,
    "hrac": "Daniel Audette",
    "klub": "Kladno",
    "zapasy": 26,
@@ -137,7 +147,7 @@
    "plus_minus": "5"
   },
   {
-   "poradi": 14,
+   "poradi": 15,
    "hrac": "Tomáš Filippi",
    "klub": "Liberec",
    "zapasy": 24,
@@ -145,16 +155,6 @@
    "asistence": 17,
    "body": 21,
    "plus_minus": "11"
-  },
-  {
-   "poradi": 15,
-   "hrac": "Martin Faško-Rudáš",
-   "klub": "Liberec",
-   "zapasy": 25,
-   "goly": 8,
-   "asistence": 12,
-   "body": 20,
-   "plus_minus": "8"
   }
  ]
 }
